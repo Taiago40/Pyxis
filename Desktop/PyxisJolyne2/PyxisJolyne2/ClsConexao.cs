@@ -35,8 +35,6 @@ namespace PyxisJolyne2
                     "Integrated Security=True;" +
                     "TrustServerCertificate=True;";
 
-                //string strConexaoSa = "Data Source=" + Environment.MachineName + "\\SQLEXPRESS;Initial Catalog=EscolaHogwarts;User ID=sa;Password=etesp;";
-
 
                 conexao = new SqlConnection(strConexao);
                 conexao.Open();

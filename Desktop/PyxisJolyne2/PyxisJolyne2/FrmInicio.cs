@@ -1,0 +1,139 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.Xml.Linq;
+
+namespace PyxisJolyne2
+{
+    public partial class FrmInicio : Form
+    {
+        private Form frmAtivo;
+        public FrmInicio()
+        {
+            InitializeComponent(); 
+        }
+
+        private void FrmInicio_Load(object sender, EventArgs e)
+        {
+            ListarDispositivos();
+
+        }
+
+        private void ListarDispositivos()
+        {
+            ClsConexao banco = new ClsConexao();
+
+            DataTable dt = banco.executarSQL("exec listarDispositivos");
+
+            dgvDispositivos.DataSource = dt;
+        }
+
+        private void FormShow(Form frm)
+        {
+            ActiveFormClose();
+            frmAtivo = frm;
+            frm.TopLevel = false;
+            pnlForm.Controls.Add(frm);
+            frm.BringToFront();
+            frm.Show();
+        }
+
+        private void ActiveFormClose()
+        {
+            if (frmAtivo != null)
+            {
+                frmAtivo.Close();
+            }
+        }
+
+        private void ActiveButton(Button frmAtivo)
+        {
+            foreach (Control ctrl in pnlMenu.Controls)
+            {
+                ctrl.ForeColor = Color.FromArgb(107, 114, 128);
+                ctrl.BackColor = Color.Black;
+            }
+
+            frmAtivo.ForeColor = Color.White;
+            frmAtivo.BackColor = Color.FromArgb(15, 56, 148);
+        }
+
+        private void btnDashboard_Click(object sender, EventArgs e)
+        {
+            ActiveButton(btnDashboard);
+            ActiveFormClose();
+        }
+
+        private void btnCadDispositivo_Click(object sender, EventArgs e)
+        {
+            ActiveButton(btnCadDispositivo);
+            FormShow(new FrmCadDispositivo());
+        }
+
+        private void btnPedidos_Click(object sender, EventArgs e)
+        {
+            ActiveButton(btnPedidos);
+            FormShow(new FrmPedidos());
+        }
+
+        private void btnClientes_Click(object sender, EventArgs e)
+        {
+            ActiveButton(btnClientes);
+            FormShow(new FrmClientes());
+        }
+
+        private void btnSuporte_Click(object sender, EventArgs e)
+        {
+            ActiveButton(btnSuporte);
+            FormShow(new FrmSuporte());
+        }
+
+        private void btnFuncionarios_Click(object sender, EventArgs e)
+        {
+            ActiveButton(btnFuncionarios);
+            FormShow(new FrmFuncionarios());
+        }
+
+        private void btnPerfil_Click(object sender, EventArgs e)
+        {
+            ActiveButton(btnPerfil);
+            FormShow(new FrmPerfil());
+        }
+
+        private void btnSair_Click(object sender, EventArgs e)
+        {
+            ActiveButton(btnSair);
+            ActiveFormClose();
+            Application.Exit();
+        }
+
+        private void txtBusca_Enter(object sender, EventArgs e)
+        {
+            if (txtBusca.Text == "Busca por id, nome, localização...")
+            {
+                txtBusca.Clear();
+                txtBusca.ForeColor = Color.White;
+            }
+        }
+
+        private void txtBusca_Leave(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtBusca.Text))
+            {
+                txtBusca.Text = "Busca por id, nome, localização...";
+                txtBusca.ForeColor = Color.FromArgb(107, 114, 128);
+            }
+        }
+
+        private void pnlForm_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+    }
+}

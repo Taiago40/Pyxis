@@ -160,6 +160,8 @@ VALUES
 ('rafa99','Rafael Gomes','rafa789','11999990009','08500-008','Rua Preta, 130','rafa99@email.com'),
 ('sofia10','Sofia Martins','sofia000','11999990010','08500-009','Rua Branca, 150','sofia10@email.com');
 
+GO
+
 INSERT INTO tblDispositivo (idCliente, nomeRastreador, descriRastreador)
 VALUES
 (1,'Tracker A','Rastreador veicular básico'),
@@ -173,8 +175,11 @@ VALUES
 (9,'Tracker I','Rastreador para animais'),
 (10,'Tracker J','Rastreador premium');
 
+GO
+
 INSERT INTO tblCargo (nomeCargo, descriCargo)
 VALUES
+
 ('Gerente','Responsável pela gestão'),
 ('Analista','Analisa processos'),
 ('Atendente','Atendimento ao cliente'),
@@ -185,6 +190,8 @@ VALUES
 ('Vendedor','Realiza vendas'),
 ('Auxiliar','Auxilia setores'),
 ('Diretor','Direção geral');
+
+GO
 
 INSERT INTO tblFuncionario (idCargo, nomeFunc, usuarioFunc, senhaFunc, cepFunc, telefoneFunc, emailFunc, dataNasc)
 VALUES
@@ -199,6 +206,8 @@ VALUES
 (9,'Bruno','bruno09','aux','08500-018','11988880009','bruno@email.com','1998-01-22'),
 (10,'Sandra','sandra10','dir','08500-019','11988880010','sandra@email.com','1975-02-28');
 
+GO
+
 INSERT INTO tblPedido (idCliente, idFuncionario, descriPedido, dataPedido, statusPedido)
 VALUES
 (1,1,'Pedido de rastreador A','2026-08-01','Concluído'),
@@ -211,6 +220,8 @@ VALUES
 (8,8,'Pedido de rastreador H','2026-08-08','Em andamento'),
 (9,9,'Pedido de rastreador I','2026-08-09','Concluído'),
 (10,10,'Pedido de rastreador J','2026-08-10','Pendente');
+
+GO
 
 INSERT INTO tblProduto (nomeProduto, preco, estoque, descriProduto)
 VALUES
@@ -225,6 +236,8 @@ VALUES
 ('Produto I',270.00,12,'Rastreador para animais'),
 ('Produto J',350.00,8,'Rastreador com bateria extra');
 
+GO
+
 INSERT INTO tblDetalhesPedido (idPedido, idProduto, quantidade)
 VALUES
 (1,1,2),
@@ -237,6 +250,8 @@ VALUES
 (8,8,2),
 (9,9,1),
 (10,10,5);
+
+GO
 
 INSERT INTO tblConversa (idFuncionario, idCliente, statusConversa, dataInicio, dataFim)
 VALUES
@@ -251,11 +266,15 @@ VALUES
 (9,9,'Concluída','2026-07-17','2026-07-18'),
 (10,10,'Em andamento','2026-07-19','2026-07-20');
 
+GO
+
 INSERT INTO tblMensagem (idConversa, conteudo, dataEnvio)
 VALUES
 (1,'Olá, seu pedido foi confirmado','2026-07-01'),
 (2,'Estamos analisando seu pedido','2026-07-03'),
 (3,'Pedido enviado com sucesso','2026-05-09');
+
+GO
 
 INSERT INTO tblPermissao (nomePermissao, descPermissao)
 VALUES
@@ -283,6 +302,8 @@ VALUES
 (9,7),  
 (10,10); 
 
+
+GO
 
 
 --Procedures:
@@ -578,7 +599,11 @@ BEGIN
 	SELECT idFuncionario as ID, nomeFunc, usuarioFunc, dataNasc, cepFunc, telefoneFunc, emailFunc
 	FROM tblFuncionario WHERE idFuncionario = @idFuncionario;
 
+
+
 END
+
+drop procedure listarFuncionario
 
 GO
 
@@ -639,4 +664,7 @@ BEGIN
     FROM tblPedido;
 END
 GO
+
+SELECT * FROM tblFuncionario
+
 

@@ -14,18 +14,19 @@ namespace PyxisJolyne2
         SqlConnection conexao = new SqlConnection();
         private SqlConnection conectar()
         {
-           /* try
-            {
-                string strConexao = "Data Source=.;Initial Catalog=PyxisDB;Integrated Security=True;";
-                conexao = new SqlConnection(strConexao);
-                conexao.Open();
-                return conexao;
-            }
-            catch
-            {
-                desconectar();
-                return null;
-            }*/
+             try
+             {
+                 string strConexao = "Data Source=.;Initial Catalog=PyxisDB;Integrated Security=True;";
+                 conexao = new SqlConnection(strConexao);
+                 conexao.Open();
+                 return conexao;
+             }
+             catch
+             {
+                 desconectar();
+                 return null;
+             }
+            /*
             try
             {
                 string strConexao =
@@ -55,7 +56,7 @@ namespace PyxisJolyne2
                     desconectar();
                     return null;
                 }
-            }
+            }*/
             
         }
 

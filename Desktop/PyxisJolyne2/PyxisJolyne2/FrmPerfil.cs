@@ -34,16 +34,24 @@ namespace PyxisJolyne2
 
             SqlCommand cmd = new SqlCommand();
 
-            //cmd.CommandText = "listarFuncionario";
-            //cmd.CommandType = CommandType.StoredProcedure;
+            cmd.CommandText = "listarFuncionario";
+            cmd.CommandType = CommandType.StoredProcedure;
 
-            //cmd.Parameters.AddWithValue("@idFuncionario", ClsUser.Id);
+            cmd.Parameters.AddWithValue("@idFuncionario", ClsUser.Id);
 
-            //DataTable dt = conexao.exSQLParametros(cmd);
+            DataTable dt = conexao.exSQLParametros(cmd);
 
 
-
-            //cmd.Parameters.AddWithValue("@loginFunc", txtEmail.Text);
+            if (dt != null && dt.Rows.Count > 0)
+            {
+                lblFuncID.Text = dt.Rows[0]["ID"].ToString();
+                lblNomeFunc.Text = dt.Rows[0]["nomeFunc"].ToString();
+                lblUsuFunc.Text = dt.Rows[0]["usuarioFunc"].ToString();
+                lblDtFunc.Text = Convert.ToDateTime(dt.Rows[0]["dataNasc"]).ToString("dd/MM/yyyy");
+                lblCepFunc.Text = dt.Rows[0]["cepFunc"].ToString();
+                lblTelFunc.Text = dt.Rows[0]["telefoneFunc"].ToString();
+                lblEmailFunc.Text = dt.Rows[0]["emailFunc"].ToString();
+            }
         }
     }
 }

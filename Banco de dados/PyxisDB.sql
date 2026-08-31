@@ -283,7 +283,9 @@ VALUES
 (9,7),  
 (10,10); 
 
-GO
+go
+
+
 
 --Procedures:
 
@@ -300,7 +302,14 @@ BEGIN
         WHERE (CAST(idCliente AS VARCHAR) = @login OR usuarioCli = @login)
           AND senhaCli = @senhaCli
     )
-        SELECT 'Login válido' AS logger;
+    SELECT
+            idCliente AS id,
+            usuarioCli AS usuário,
+            nomeCli AS nome,
+            'Login válido' AS logger
+        FROM tblCliente
+        WHERE (CAST(idCliente AS VARCHAR(30)) = @login OR usuarioCli = @login)
+          AND senhaCli = @senhaCli;
     ELSE
         SELECT 'Login inválido' AS logger;
 END
@@ -317,7 +326,8 @@ BEGIN
 	INSERT INTO tblCliente (usuarioCli, nomeCli, senhaCli, emailCli)
     VALUES (@usuarioCli, @nomeCli, @senhaCli, @emailCli);
 
-    SELECT SCOPE_IDENTITY() AS NovoID;
+    SELECT idCliente AS id, usuarioCli AS usuário, nomeCli AS nome, SCOPE_IDENTITY() AS NovoID from tblCliente
+	WHERE usuarioCli = @usuarioCli
 END
 GO
 
@@ -366,16 +376,27 @@ BEGIN
 END;
 GO
 
+
 CREATE PROCEDURE excluirCliente
     @idCliente INT
 AS
 BEGIN
-    DELETE FROM tblCliente
-    WHERE idCliente = @idCliente;
+    IF EXISTS (
+        SELECT 1
+        FROM tblCliente
+        WHERE idCliente = @idCliente
+    )
+    BEGIN
+        DELETE FROM tblCliente
+        WHERE idCliente = @idCliente;
 
-    SELECT 'Cliente excluído com sucesso' AS Status;
+        SELECT 'Cliente excluído com sucesso' AS Status;
+    END
+    ELSE
+    BEGIN
+        SELECT 'Cliente não encontrado' AS Status;
+    END
 END;
-
 GO
 
 CREATE PROCEDURE listarClientes

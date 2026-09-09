@@ -1,0 +1,21 @@
+.c1{
+    background: linear-gradient(to bottom right, #191818, #021140);
+    text-align: center;
+    padding: 20px;
+}
+
+.c1 h1{
+    margin-bottom: 10px;
+    font-size: 2.8rem;
+}
+
+form{
+    background: linear-gradient( #021140, #191818);
+    text-align: center;
+    padding: 30px 10px;
+}
+
+form div{
+    color: #dbdbdb;
+    border: 1px solid #dbdbdd;
+}

@@ -1,0 +1,95 @@
+.c1{
+    background: linear-gradient(to bottom right, #021140, #191818);
+    text-align: center;
+    padding: 20px 30px;
+}
+.c1 h1{
+    margin-bottom: 10px;
+    font-size: 2.8rem;
+}
+
+.c2{
+    text-align: center;
+    background: linear-gradient(#021140, #191818);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 30px;
+}
+
+.caixas{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 10px;
+}
+
+.caixas div{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(217, 217, 217, 0.19);
+    border: 1px solid #dbdbdb;
+    border-radius: 10px;
+    padding: 15px;
+    gap: 25px;
+    text-align: center;
+}
+
+.caixas div, .caixa1, .caixa2{
+    background-color: rgba(217, 217, 217, 0.19);
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+}
+
+.caixa1{
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 18px;
+}
+.info{
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+    justify-content: space-between;
+}
+.i{
+    display: flex;
+    flex-direction: column;
+}
+
+.caixa2{
+    padding: 10px;
+    font-size: 1.1rem;
+}
+
+.form-car{
+    background: linear-gradient(to right, #120750, #1B50C2);
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.form-car input[type="submit"], .form-car a{
+    width: 200px;
+    margin: 10px;
+    display: inline-block;
+    color: #dbdbdb;
+    border-radius: 5px;
+    background-color: #13386F;
+    border: 1px solid #00BFFF;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.form-car input[type="submit"]:hover, .form-car a:hover{
+    background-color: #4F66DA;
+    border-color: #4F66DA;
+}
+
+
+.form-car h1, p{
+    margin-bottom: 15px;
+}

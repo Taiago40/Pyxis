@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/geral.css">
+    <link rel="stylesheet" href="css/carrinho.css">
+    <title>Pyxis</title>
+</head>
+
+<body>
+    <header>
+        <img src="imagens/LogoPyxis.jpeg" alt="Logo da empresa">
+        
+        <nav>
+            <ul class="nav-list">
+                <li class="menu"><a href="index.html">Início</a></li>
+                <li class="menu"><a href="Produto.html">Produto</a></li>
+                <li class="menu"><a href="Recursos.html">Recursos</a></li>
+                <li class="menu"><a href="Sobre.html">Sobre</a></li>
+                <li class="menu"><a href="FAQ.html">FAQ</a></li>
+                <li class="menu"><a href="Contato.html">Contato</a></li>
+            </ul>
+            
+            <div class="funcoes">
+                <a href="Carrinho.html">🛒</a>
+                <a href="Entrar.html" class="entrar">👤 Entrar</a>
+
+                <button class="menu-burguer">
+                    <span class="l1"></span>
+                    <span class="l2"></span>
+                    <span class="l3"></span>
+                </button>
+            </div>
+        </nav>     
+        
+    </header>
+
+    <main>
+        <!--carrinho vazio-->
+        <div>
+            <h1>
+                Carrinho vazio
+            </h1>
+            <p>
+                Você ainda não adicionou nenhum produto no carrinho
+            </p>
+            <a href="Produto.html">
+                <button>Ver produto</button>
+            </a>
+        </div>
+
+
+        <!--carrinho com itens-->
+        <form action="php/compra.php">
+            <h1>
+                Carrinho de Compras
+            </h1>
+            <label id="quanti_itens"></label>
+
+            <div>
+                <img src="" alt="Logo do produto">
+                <label id="nome_prod"></label>
+
+                <input type="number" id="qtd" value="1" min="1">
+
+                <input type="submit" value="Tirar">
+
+                <label id="preco"></label>
+            </div>
+
+            <div>
+                <h1>
+                    Resumo do pedido
+                </h1>
+                <p>
+                    Subtotal
+                </p>
+                <label id="subtotal"></label>
+
+                <p>
+                    Frete
+                </p>
+                <label id="frete"></label>
+
+                <p>-----------------------</p>
+
+                <p>
+                    Total
+                </p>
+                <label id="total"></label>
+
+
+                <input type="submit" value="Finalizar Compra">
+                <a href="Produto.html">
+                    <button>Continuar Comprando</button>
+                </a>        
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <!--cima-->
+        <div class="footer-cima">
+            <div class="cima">
+                <h1>
+                    Pyxis
+                </h1>
+    
+                <p>
+                    Tecnologia de rastreamento e monitoramento de ultima geração para proteger o que é mais importante para
+                    você.
+                </p>
+            </div>
+
+            <div class="cima">
+                <h1>
+                    Empresa
+                </h1>
+    
+                <a href="Sobre.html">
+                    Sobre
+                </a>
+                <a href="FAQ.html">
+                    FAQ
+                </a>
+                <a href="Contato.html">
+                    Contato
+                </a>
+            </div>
+
+            <div class="cima">
+                <h1>Contato</h1>
+                <p>
+                    contato@pyxis.com<br>
+                    (11) <!--preencher--><br>
+                    São Paulo, SP - Brasil
+                </p>
+            </div>
+
+        </div>
+        <!--baixo-->
+        <div class="footer-baixo">
+            <p>
+                @2026 Pyxis. Todos os direitos reservados. Projeto TCC - Ensino Médio.
+            </p>
+
+            <!--chat-->
+            
+            <div class="chat">
+                <div>
+                    <h1>
+                        Suporte
+                    </h1>
+                </div>
+                <!--respostas-->
+                <div>
+                    
+                </div>
+                <!--mensagem-->
+                <form action="php/mensagens.php">
+                    <input type="text" placeholder="Digite sua mensagem...">
+                    <input type="submit" value="📤">
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/menu.js"></script>
+</body>
+
+</html>

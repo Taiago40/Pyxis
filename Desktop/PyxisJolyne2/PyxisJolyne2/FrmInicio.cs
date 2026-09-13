@@ -125,6 +125,11 @@ namespace PyxisJolyne2
             Application.Exit();
         }
 
+        public void AbrirConversa()
+        {
+            FormShow(new FrmConversa());
+        }
+
         private void txtBusca_Enter(object sender, EventArgs e)
         {
             if (txtBusca.Text == "Busca por id, nome, localização...")
@@ -147,5 +152,6 @@ namespace PyxisJolyne2
         {
 
         }
+
     }
 }

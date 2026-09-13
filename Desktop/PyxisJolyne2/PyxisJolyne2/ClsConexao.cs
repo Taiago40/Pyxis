@@ -14,7 +14,6 @@ namespace PyxisJolyne2
         SqlConnection conexao = new SqlConnection();
         private SqlConnection conectar()
         {
-            
             try
             {
                 string strConexao =

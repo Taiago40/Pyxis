@@ -21,6 +21,8 @@ namespace PyxisJolyne2
         {
             ListarFuncionario();
 
+            btnAdicionar.Visible = ClsUser.AdicionarFuncionarios();
+
         }
 
         private void ListarFuncionario()

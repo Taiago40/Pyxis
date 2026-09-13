@@ -14,22 +14,24 @@ namespace PyxisJolyne2
 
         public static bool AcessarDispositivo()
         {
-            return IdCargo == 3 || IdCargo == 1;
+            return IdCargo == 2 || IdCargo == 1;
         }
 
         public static bool AcessarPedido()
         {
-            return IdCargo == 3 || IdCargo == 4;
+            return IdCargo == 4 || IdCargo == 1;
         }
 
         public static bool AcessarSuporte()
         {
-            return IdCargo == 3 || IdCargo == 2;
+            return IdCargo == 3 || IdCargo == 1;
         }
 
-        public static bool AcessarFuncionarios()
+
+
+        public static bool AdicionarFuncionarios()
         {
-            return IdCargo == 3 || IdCargo == 5;
+            return IdCargo == 5 || IdCargo == 1;
         }
 
         public static bool Acessar()

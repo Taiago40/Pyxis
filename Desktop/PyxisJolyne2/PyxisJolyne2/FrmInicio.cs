@@ -23,6 +23,13 @@ namespace PyxisJolyne2
         {
             ListarDispositivos();
 
+            //Acessos
+            btnCadDispositivo.Visible = ClsUser.AcessarDispositivo();
+            btnPedidos.Visible = ClsUser.AcessarPedido();
+            btnSuporte.Visible = ClsUser.AcessarSuporte();
+
+
+
         }
 
         private void ListarDispositivos()

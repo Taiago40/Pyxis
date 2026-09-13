@@ -37,8 +37,10 @@ namespace PyxisJolyne2
         private void FormShow(Form frm)
         {
             ActiveFormClose();
+            frmDashboard.Visible = false;
             frmAtivo = frm;
             frm.TopLevel = false;
+            frm.Dock = DockStyle.Fill;
             pnlForm.Controls.Add(frm);
             frm.BringToFront();
             frm.Show();
@@ -68,6 +70,9 @@ namespace PyxisJolyne2
         {
             ActiveButton(btnDashboard);
             ActiveFormClose();
+
+            frmDashboard.Visible = true;
+            frmDashboard.BringToFront();
         }
 
         private void btnCadDispositivo_Click(object sender, EventArgs e)

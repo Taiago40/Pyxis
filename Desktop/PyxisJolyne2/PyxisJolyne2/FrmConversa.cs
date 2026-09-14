@@ -28,7 +28,7 @@ namespace PyxisJolyne2
             this.idConversa = idConversa;
 
             urlMensagens =
-                "http://localhost/Site/php/cliente/mensagens.php?idConversa="
+                "http://localhost:8080/Site/php/cliente/mensagens.php?idConversa="
                 + idConversa;
 
             Load += FrmConversa_Load;
@@ -49,7 +49,7 @@ namespace PyxisJolyne2
                 {
                     Panel painelMensagem = new Panel();
 
-                    painelMensagem.Width = flpMensagens.ClientSize.Width - 30;
+                    painelMensagem.Width = flpMensagens.ClientSize.Width - 40;
                     painelMensagem.Height = 50;
                     painelMensagem.Margin = new Padding(5);
 
@@ -60,6 +60,7 @@ namespace PyxisJolyne2
                     lblMensagem.MaximumSize = new Size(300, 0);
 
                     lblMensagem.Padding = new Padding(12);
+                    lblMensagem.Font = new Font("Arial", 14);
 
                     if (mensagem.tipoRemetente == "Cliente")
                     {
@@ -69,7 +70,7 @@ namespace PyxisJolyne2
                     }
                     else if (mensagem.tipoRemetente == "Funcionario")
                     {
-                        lblMensagem.BackColor = Color.LightBlue;
+                        lblMensagem.BackColor = Color.SlateBlue;
 
                         lblMensagem.Location = new Point(
                             painelMensagem.Width - lblMensagem.PreferredWidth,
@@ -109,13 +110,11 @@ namespace PyxisJolyne2
                 var conteudo = new FormUrlEncodedContent(dados);
 
                 HttpResponseMessage resposta = await cliente.PostAsync(
-                    "http://localhost/Site/php/funcionario/enviar.php",
+                    "http://localhost:8080/Site/php/funcionario/enviar.php",
                     conteudo
                 );
 
                 string respostaTexto = await resposta.Content.ReadAsStringAsync();
-
-                MessageBox.Show(respostaTexto);
 
                 txtMensagem.Clear();
 

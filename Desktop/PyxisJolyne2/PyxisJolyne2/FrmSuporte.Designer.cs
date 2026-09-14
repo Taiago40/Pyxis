@@ -52,9 +52,10 @@
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.Snow;
             this.label1.Location = new System.Drawing.Point(0, 0);
+            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Padding = new System.Windows.Forms.Padding(50, 0, 0, 0);
-            this.label1.Size = new System.Drawing.Size(1205, 92);
+            this.label1.Padding = new System.Windows.Forms.Padding(38, 0, 0, 0);
+            this.label1.Size = new System.Drawing.Size(904, 75);
             this.label1.TabIndex = 0;
             this.label1.Text = "Suporte ao cliente";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -68,10 +69,11 @@
             this.flowLayoutPanel1.Controls.Add(this.panel2);
             this.flowLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.flowLayoutPanel1.FlowDirection = System.Windows.Forms.FlowDirection.TopDown;
-            this.flowLayoutPanel1.Location = new System.Drawing.Point(0, 92);
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(0, 75);
+            this.flowLayoutPanel1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Padding = new System.Windows.Forms.Padding(50, 20, 50, 20);
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(1205, 746);
+            this.flowLayoutPanel1.Padding = new System.Windows.Forms.Padding(38, 16, 38, 16);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(904, 606);
             this.flowLayoutPanel1.TabIndex = 1;
             this.flowLayoutPanel1.WrapContents = false;
             // 
@@ -79,23 +81,24 @@
             // 
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.Snow;
-            this.label2.Location = new System.Drawing.Point(53, 20);
+            this.label2.Location = new System.Drawing.Point(40, 16);
+            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(1041, 54);
+            this.label2.Size = new System.Drawing.Size(781, 44);
             this.label2.TabIndex = 2;
             this.label2.Text = "Chats em andamento";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // pnlConversa
             // 
-            this.pnlConversa.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
+            this.pnlConversa.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(52)))), ((int)(((byte)(104)))));
             this.pnlConversa.Controls.Add(this.lblUltMsg);
             this.pnlConversa.Controls.Add(this.lblNomeCliente);
-            this.pnlConversa.Location = new System.Drawing.Point(55, 84);
-            this.pnlConversa.Margin = new System.Windows.Forms.Padding(5, 10, 5, 10);
+            this.pnlConversa.Location = new System.Drawing.Point(42, 68);
+            this.pnlConversa.Margin = new System.Windows.Forms.Padding(4, 8, 4, 8);
             this.pnlConversa.Name = "pnlConversa";
-            this.pnlConversa.Padding = new System.Windows.Forms.Padding(10);
-            this.pnlConversa.Size = new System.Drawing.Size(1136, 126);
+            this.pnlConversa.Padding = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.pnlConversa.Size = new System.Drawing.Size(897, 102);
             this.pnlConversa.TabIndex = 1;
             this.pnlConversa.Click += new System.EventHandler(this.pnlConversa_Click);
             this.pnlConversa.Paint += new System.Windows.Forms.PaintEventHandler(this.pnlConversa_Paint);
@@ -104,103 +107,108 @@
             // 
             this.lblUltMsg.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblUltMsg.ForeColor = System.Drawing.Color.Snow;
-            this.lblUltMsg.Location = new System.Drawing.Point(22, 62);
+            this.lblUltMsg.Location = new System.Drawing.Point(16, 50);
+            this.lblUltMsg.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblUltMsg.Name = "lblUltMsg";
-            this.lblUltMsg.Size = new System.Drawing.Size(499, 41);
+            this.lblUltMsg.Size = new System.Drawing.Size(374, 33);
             this.lblUltMsg.TabIndex = 4;
-            this.lblUltMsg.Text = "Estou com problemas como meu rastreador";
+            this.lblUltMsg.Text = "descrição";
             this.lblUltMsg.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // lblNomeCliente
             // 
             this.lblNomeCliente.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNomeCliente.ForeColor = System.Drawing.Color.Snow;
-            this.lblNomeCliente.Location = new System.Drawing.Point(13, 10);
+            this.lblNomeCliente.Location = new System.Drawing.Point(10, 8);
+            this.lblNomeCliente.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblNomeCliente.Name = "lblNomeCliente";
-            this.lblNomeCliente.Size = new System.Drawing.Size(1041, 41);
+            this.lblNomeCliente.Size = new System.Drawing.Size(781, 33);
             this.lblNomeCliente.TabIndex = 3;
-            this.lblNomeCliente.Text = "Maria Oliveira";
+            this.lblNomeCliente.Text = "Painel de Conversa";
             this.lblNomeCliente.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.lblNomeCliente.Click += new System.EventHandler(this.label3_Click);
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
+            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(52)))), ((int)(((byte)(104)))));
             this.panel1.Controls.Add(this.label3);
             this.panel1.Controls.Add(this.label4);
-            this.panel1.Location = new System.Drawing.Point(55, 230);
-            this.panel1.Margin = new System.Windows.Forms.Padding(5, 10, 5, 10);
+            this.panel1.Location = new System.Drawing.Point(42, 186);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4, 8, 4, 8);
             this.panel1.Name = "panel1";
-            this.panel1.Padding = new System.Windows.Forms.Padding(10);
-            this.panel1.Size = new System.Drawing.Size(1136, 126);
+            this.panel1.Padding = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.panel1.Size = new System.Drawing.Size(897, 102);
             this.panel1.TabIndex = 3;
             // 
             // label3
             // 
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.Color.Snow;
-            this.label3.Location = new System.Drawing.Point(22, 62);
+            this.label3.Location = new System.Drawing.Point(16, 50);
+            this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(1041, 41);
+            this.label3.Size = new System.Drawing.Size(781, 33);
             this.label3.TabIndex = 4;
-            this.label3.Text = "Estou com problemas como meu rastreador";
+            this.label3.Text = "descrição";
             this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // label4
             // 
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.Color.Snow;
-            this.label4.Location = new System.Drawing.Point(13, 10);
+            this.label4.Location = new System.Drawing.Point(10, 8);
+            this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(1041, 41);
+            this.label4.Size = new System.Drawing.Size(781, 33);
             this.label4.TabIndex = 3;
-            this.label4.Text = "Maria Oliveira";
+            this.label4.Text = "Painel de Conversa";
             this.label4.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // panel2
             // 
-            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(128)))), ((int)(((byte)(255)))));
+            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(18)))), ((int)(((byte)(52)))), ((int)(((byte)(104)))));
             this.panel2.Controls.Add(this.label5);
             this.panel2.Controls.Add(this.label6);
-            this.panel2.Location = new System.Drawing.Point(55, 376);
-            this.panel2.Margin = new System.Windows.Forms.Padding(5, 10, 5, 10);
+            this.panel2.Location = new System.Drawing.Point(42, 304);
+            this.panel2.Margin = new System.Windows.Forms.Padding(4, 8, 4, 8);
             this.panel2.Name = "panel2";
-            this.panel2.Padding = new System.Windows.Forms.Padding(10);
-            this.panel2.Size = new System.Drawing.Size(1136, 126);
+            this.panel2.Padding = new System.Windows.Forms.Padding(8, 8, 8, 8);
+            this.panel2.Size = new System.Drawing.Size(897, 102);
             this.panel2.TabIndex = 4;
             // 
             // label5
             // 
             this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label5.ForeColor = System.Drawing.Color.Snow;
-            this.label5.Location = new System.Drawing.Point(22, 62);
+            this.label5.Location = new System.Drawing.Point(16, 50);
+            this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(1041, 41);
+            this.label5.Size = new System.Drawing.Size(781, 33);
             this.label5.TabIndex = 4;
-            this.label5.Text = "Estou com problemas como meu rastreador";
+            this.label5.Text = "descrição";
             this.label5.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // label6
             // 
             this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label6.ForeColor = System.Drawing.Color.Snow;
-            this.label6.Location = new System.Drawing.Point(13, 10);
+            this.label6.Location = new System.Drawing.Point(10, 8);
+            this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(1041, 41);
+            this.label6.Size = new System.Drawing.Size(781, 33);
             this.label6.TabIndex = 3;
-            this.label6.Text = "Maria Oliveira";
+            this.label6.Text = "Painel de Conversa";
             this.label6.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // FrmSuporte
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(7)))), ((int)(((byte)(14)))), ((int)(((byte)(38)))));
-            this.ClientSize = new System.Drawing.Size(1205, 838);
+            this.ClientSize = new System.Drawing.Size(904, 681);
             this.Controls.Add(this.flowLayoutPanel1);
             this.Controls.Add(this.label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "FrmSuporte";
             this.Text = "FrmSuporte";
             this.Load += new System.EventHandler(this.FrmSuporte_Load);

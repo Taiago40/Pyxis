@@ -73,7 +73,6 @@ namespace PyxisJolyne2
                     ClsUser.Id = Convert.ToInt32(dt.Rows[0]["idFuncionario"]); 
                     ClsUser.IdCargo = Convert.ToInt32(dt.Rows[0]["idCargo"]);
 
-                    MessageBox.Show("Bem-vindo!");
 
                     FrmInicio formInicio = new FrmInicio();
                     this.Hide();

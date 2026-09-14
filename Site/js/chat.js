@@ -1,5 +1,8 @@
 async function carregarMensagens() {
-    const resposta = await fetch("php/cliente/mensagens.php");
+    const resposta = await fetch(
+        "php/cliente/mensagens.php?idConversa=1"
+    );
+
     const mensagens = await resposta.json();
 
     const areaMensagens = document.querySelector(".chat-mensagens");
@@ -13,7 +16,8 @@ async function carregarMensagens() {
 
         if (mensagem.tipoRemetente === "Cliente") {
             div.classList.add("cliente");
-        } else if (mensagem.tipoRemetente === "Funcionario") {
+        } 
+        else if (mensagem.tipoRemetente === "Funcionario") {
             div.classList.add("funcionario");
         }
 
@@ -31,7 +35,10 @@ const formChat = document.getElementById("formChat");
 formChat.addEventListener("submit", async function(event) {
     event.preventDefault();
 
-    const campoMensagem = formChat.querySelector("input[name='mensagem']");
+    const campoMensagem = formChat.querySelector(
+        "input[name='mensagem']"
+    );
+
     const mensagem = campoMensagem.value.trim();
 
     if (mensagem === "") {
@@ -39,6 +46,8 @@ formChat.addEventListener("submit", async function(event) {
     }
 
     const dados = new FormData();
+
+    dados.append("idConversa", "1");
     dados.append("mensagem", mensagem);
 
     await fetch("php/cliente/enviar.php", {
@@ -48,10 +57,10 @@ formChat.addEventListener("submit", async function(event) {
 
     campoMensagem.value = "";
 
-    carregarMensagens();
+    await carregarMensagens();
 });
 
 
 carregarMensagens();
 
-setInterval(carregarMensagens, 3000);
+setInterval(carregarMensagens, 2000);

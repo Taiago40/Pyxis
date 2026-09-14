@@ -2,7 +2,7 @@
 
 require_once "conexao.php";
 
-$idConversa = 1;
+$idConversa = $_GET["idConversa"];
 
 $sql = "SELECT conteudo, tipoRemetente, dataEnvio
         FROM tblMensagem

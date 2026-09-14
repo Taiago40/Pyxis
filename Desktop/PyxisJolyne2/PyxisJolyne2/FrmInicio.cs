@@ -125,9 +125,9 @@ namespace PyxisJolyne2
             Application.Exit();
         }
 
-        public void AbrirConversa()
+        public void AbrirConversa(int idConversa)
         {
-            FormShow(new FrmConversa());
+            FormShow(new FrmConversa(idConversa));
         }
 
         private void txtBusca_Enter(object sender, EventArgs e)

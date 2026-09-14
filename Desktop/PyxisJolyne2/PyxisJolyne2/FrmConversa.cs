@@ -7,6 +7,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Net.Http;
+using Newtonsoft.Json;
+using System.Collections.Generic;
 
 namespace PyxisJolyne2
 {
@@ -14,17 +17,141 @@ namespace PyxisJolyne2
     {
         private int idConversa;
 
-        public FrmConversa(int id)
+        private static readonly HttpClient cliente = new HttpClient();
+
+        private string urlMensagens;
+
+        public FrmConversa(int idConversa)
         {
             InitializeComponent();
 
-            idConversa = id;
+            this.idConversa = idConversa;
+
+            urlMensagens =
+                "http://localhost/Site/php/cliente/mensagens.php?idConversa="
+                + idConversa;
+
+            Load += FrmConversa_Load;
         }
 
-
-        public FrmConversa()
+        private async Task CarregarMensagens()
         {
-            InitializeComponent();
+            try
+            {
+                string resposta = await cliente.GetStringAsync(urlMensagens);
+
+                List<Mensagem> mensagens =
+                    JsonConvert.DeserializeObject<List<Mensagem>>(resposta);
+
+                flpMensagens.Controls.Clear();
+
+                foreach (Mensagem mensagem in mensagens)
+                {
+                    Panel painelMensagem = new Panel();
+
+                    painelMensagem.Width = flpMensagens.ClientSize.Width - 30;
+                    painelMensagem.Height = 50;
+                    painelMensagem.Margin = new Padding(5);
+
+                    Label lblMensagem = new Label();
+
+                    lblMensagem.Text = mensagem.conteudo;
+                    lblMensagem.AutoSize = true;
+                    lblMensagem.MaximumSize = new Size(300, 0);
+
+                    lblMensagem.Padding = new Padding(12);
+
+                    if (mensagem.tipoRemetente == "Cliente")
+                    {
+                        lblMensagem.BackColor = Color.LightGray;
+
+                        lblMensagem.Location = new Point(0, 0);
+                    }
+                    else if (mensagem.tipoRemetente == "Funcionario")
+                    {
+                        lblMensagem.BackColor = Color.LightBlue;
+
+                        lblMensagem.Location = new Point(
+                            painelMensagem.Width - lblMensagem.PreferredWidth,
+                            0
+                        );
+                    }
+
+                    painelMensagem.Controls.Add(lblMensagem);
+                    flpMensagens.Controls.Add(painelMensagem);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    "Erro ao carregar mensagens:\n\n" + ex.Message
+                );
+            }
+        }
+
+        private async Task EnviarMensagem()
+        {
+            try
+            {
+                string mensagem = txtMensagem.Text.Trim();
+
+                if (mensagem == "")
+                {
+                    return;
+                }
+
+                var dados = new Dictionary<string, string>
+                {
+                    { "idConversa", idConversa.ToString() },
+                    { "mensagem", mensagem }
+                };
+
+                var conteudo = new FormUrlEncodedContent(dados);
+
+                HttpResponseMessage resposta = await cliente.PostAsync(
+                    "http://localhost/Site/php/funcionario/enviar.php",
+                    conteudo
+                );
+
+                string respostaTexto = await resposta.Content.ReadAsStringAsync();
+
+                MessageBox.Show(respostaTexto);
+
+                txtMensagem.Clear();
+
+                await CarregarMensagens();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    "Erro ao enviar mensagem:\n\n" + ex.Message,
+                    "Erro",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error
+                );
+            }
+        }
+
+        private async void FrmConversa_Load(object sender, EventArgs e)
+        {
+            await CarregarMensagens();
+
+            timer1.Start();
+        }
+
+        private void flpMensagens_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private async void btnEnviar_Click(object sender, EventArgs e)
+        {
+            await EnviarMensagem();
+        }
+
+        private async void timer1_Tick(object sender, EventArgs e)
+        {
+            await CarregarMensagens();
         }
     }
 }

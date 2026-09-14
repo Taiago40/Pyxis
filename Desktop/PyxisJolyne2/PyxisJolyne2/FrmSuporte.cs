@@ -8,14 +8,18 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
+
 namespace PyxisJolyne2
 {
     public partial class FrmSuporte : Form
     {
+
         public FrmSuporte()
         {
             InitializeComponent();
         }
+
+        
 
         private void FrmSuporte_Load(object sender, EventArgs e)
         {
@@ -46,7 +50,12 @@ namespace PyxisJolyne2
         {
             FrmInicio inicio = (FrmInicio)this.ParentForm;
 
-            inicio.AbrirConversa();
+            inicio.AbrirConversa(1);
+        }
+
+        private void pnlConversa_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 

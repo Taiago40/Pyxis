@@ -98,6 +98,7 @@
             this.pnlConversa.Size = new System.Drawing.Size(1136, 126);
             this.pnlConversa.TabIndex = 1;
             this.pnlConversa.Click += new System.EventHandler(this.pnlConversa_Click);
+            this.pnlConversa.Paint += new System.Windows.Forms.PaintEventHandler(this.pnlConversa_Paint);
             // 
             // lblUltMsg
             // 

@@ -205,6 +205,9 @@ footer{
     height: 290px;
     padding: 10px;
     overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 .chat form {
@@ -225,6 +228,25 @@ footer{
     border: none;
     border-radius: 5px;
     cursor: pointer;
+}
+
+.mensagem {
+    width: fit-content;
+    max-width: 70%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background-color: #eee;
+    word-wrap: break-word;
+}
+
+.mensagem.cliente {
+    align-self: flex-end;
+    background-color: #eee;
+}
+
+.mensagem.funcionario {
+    align-self: flex-start;
+    background-color: #ddd;
 }
 
 @media (max-width: 760px) {

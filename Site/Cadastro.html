@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/geral.css">
+    <link rel="stylesheet" href="css/cadastro.css">
+    <script src="js/conexoes.js" defer></script>
+    <title>Pyxis</title>
+</head>
+
+<body>
+
+    <header>
+        <img src="imagens/LogoPyxis.jpeg" alt="Logo da empresa">
+
+        <nav>
+            <ul class="nav-list">
+                <li class="menu"><a href="index.html">Início</a></li>
+                <li class="menu"><a href="Produto.html">Produto</a></li>
+                <li class="menu"><a href="Recursos.html">Recursos</a></li>
+                <li class="menu"><a href="Sobre.html">Sobre</a></li>
+                <li class="menu"><a href="FAQ.html">FAQ</a></li>
+                <li class="menu"><a href="Contato.html">Contato</a></li>
+            </ul>
+
+            <div class="funcoes">
+                <a href="Carrinho.html">🛒</a>
+                <a href="Entrar.html" class="entrar">👤 Entrar</a>
+
+                <button class="menu-burguer">
+                    <span class="l1"></span>
+                    <span class="l2"></span>
+                    <span class="l3"></span>
+                </button>
+            </div>
+        </nav>
+
+    </header>
+
+    <main>
+            <div>
+
+                <h1>Criar conta</h1>
+
+                <p>Cadastre-se para começar a usar</p>
+
+                <h5>Nome de usuário</h5>
+                <input
+                    id="usu"
+                    type="text"
+                    name="usuario"
+                    placeholder="Seu nome de usuário"
+                    required>
+
+                <h2>Email</h2>
+                <input
+                    id="email"
+                    type="email"
+                    name="email"
+                    placeholder="seu@email.com"
+                    required>
+
+                <h3>Senha</h3>
+                <input
+                    id="senha"
+                    type="password"
+                    name="senha"
+                    placeholder="Sua senha"
+                    required>
+
+                <h4>Confirmar senha</h4>
+                <input
+                    type="password"
+                    name="confirmar_senha"
+                    placeholder="Confirme sua senha"
+                    required>
+
+                <h5>Nome Completo</h5>
+                <input
+                    id="nome"
+                    type="text"
+                    name="Nome"
+                    placeholder="Seu nome completo"
+                    required>
+                
+                <h5>Telefone</h5>
+                <input
+                    id="telefone"
+                    type="number"
+                    name="telefone"
+                    placeholder="Seu telefone"
+                    required>
+                
+                <h5>CEP</h5>
+                <input
+                    id="cep"
+                    type="number"
+                    name="Cep"
+                    placeholder="Seu CEP"
+                    required>
+
+                <h5>Endereço</h5>
+                <input
+                    id="endereco"
+                    type="text"
+                    name="Endereco"
+                    placeholder="Seu Endereço"
+                    required>
+
+                <button onclick="cadastro()">
+                        Cadastrar
+                </button>
+
+                <p>Já tem uma conta?</p>
+
+                <a href="Entrar.html">Faça login</a>
+
+            </div>
+    </main>
+
+    <footer>
+
+        <div class="footer-cima">
+
+            <div class="cima">
+                <h1>Pyxis</h1>
+
+                <p>
+                    Tecnologia de rastreamento e monitoramento de última geração
+                    para proteger o que é mais importante para você.
+                </p>
+            </div>
+
+            <div class="cima">
+                <h1>Empresa</h1>
+
+                <a href="Sobre.html">Sobre</a>
+                <a href="FAQ.html">FAQ</a>
+                <a href="Contato.html">Contato</a>
+            </div>
+
+            <div class="cima">
+                <h1>Contato</h1>
+
+                <p>
+                    contato@pyxis.com<br>
+                    (11) XXXXX-XXXX<br>
+                    São Paulo - SP
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-baixo">
+
+            <p>
+                ©2026 Pyxis. Todos os direitos reservados.
+            </p>
+
+            <div class="chat">
+                <div class="chat-topo">
+                    <h1>Suporte</h1>
+                    <button class="fechar-chat">✕</button>
+                </div>
+
+                <div class="chat-mensagens">
+                    
+                </div>
+
+                <form id="formChat">
+                    <input type="text" name="mensagem" placeholder="Digite sua mensagem...">
+                    <input type="submit" value="📤">
+                </form>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="js/menu.js"></script>
+
+    <script src="js/conexoes.js"></script>
+
+</body>
+
+</html>

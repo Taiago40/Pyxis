@@ -44,8 +44,10 @@
             this.label5 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.pnlUsuario.SuspendLayout();
             this.pnlInfo.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // lblUsuFunc
@@ -63,6 +65,7 @@
             // 
             // pnlUsuario
             // 
+            this.pnlUsuario.Controls.Add(this.pictureBox1);
             this.pnlUsuario.Controls.Add(this.lblUsuFunc);
             this.pnlUsuario.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlUsuario.Location = new System.Drawing.Point(20, 0);
@@ -102,6 +105,7 @@
             this.pnlInfo.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlInfo.Location = new System.Drawing.Point(20, 209);
             this.pnlInfo.Name = "pnlInfo";
+            this.pnlInfo.Padding = new System.Windows.Forms.Padding(5);
             this.pnlInfo.Size = new System.Drawing.Size(864, 452);
             this.pnlInfo.TabIndex = 23;
             // 
@@ -110,7 +114,7 @@
             this.lblEmailFunc.AutoSize = true;
             this.lblEmailFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblEmailFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.lblEmailFunc.Location = new System.Drawing.Point(38, 390);
+            this.lblEmailFunc.Location = new System.Drawing.Point(43, 395);
             this.lblEmailFunc.Name = "lblEmailFunc";
             this.lblEmailFunc.Size = new System.Drawing.Size(0, 20);
             this.lblEmailFunc.TabIndex = 12;
@@ -120,7 +124,7 @@
             this.lblTelFunc.AutoSize = true;
             this.lblTelFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTelFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.lblTelFunc.Location = new System.Drawing.Point(38, 315);
+            this.lblTelFunc.Location = new System.Drawing.Point(43, 320);
             this.lblTelFunc.Name = "lblTelFunc";
             this.lblTelFunc.Size = new System.Drawing.Size(0, 20);
             this.lblTelFunc.TabIndex = 11;
@@ -130,7 +134,7 @@
             this.lblNomeFunc.AutoSize = true;
             this.lblNomeFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNomeFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.lblNomeFunc.Location = new System.Drawing.Point(38, 121);
+            this.lblNomeFunc.Location = new System.Drawing.Point(43, 126);
             this.lblNomeFunc.Name = "lblNomeFunc";
             this.lblNomeFunc.Size = new System.Drawing.Size(0, 20);
             this.lblNomeFunc.TabIndex = 10;
@@ -140,7 +144,7 @@
             this.lblDtFunc.AutoSize = true;
             this.lblDtFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblDtFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.lblDtFunc.Location = new System.Drawing.Point(38, 180);
+            this.lblDtFunc.Location = new System.Drawing.Point(43, 185);
             this.lblDtFunc.Name = "lblDtFunc";
             this.lblDtFunc.Size = new System.Drawing.Size(0, 20);
             this.lblDtFunc.TabIndex = 9;
@@ -150,7 +154,7 @@
             this.lblCepFunc.AutoSize = true;
             this.lblCepFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblCepFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.lblCepFunc.Location = new System.Drawing.Point(38, 247);
+            this.lblCepFunc.Location = new System.Drawing.Point(43, 252);
             this.lblCepFunc.Name = "lblCepFunc";
             this.lblCepFunc.Size = new System.Drawing.Size(0, 20);
             this.lblCepFunc.TabIndex = 8;
@@ -160,7 +164,7 @@
             this.lblFuncID.AutoSize = true;
             this.lblFuncID.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblFuncID.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.lblFuncID.Location = new System.Drawing.Point(38, 58);
+            this.lblFuncID.Location = new System.Drawing.Point(43, 63);
             this.lblFuncID.Name = "lblFuncID";
             this.lblFuncID.Size = new System.Drawing.Size(0, 20);
             this.lblFuncID.TabIndex = 6;
@@ -170,7 +174,7 @@
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            this.label8.Location = new System.Drawing.Point(32, 212);
+            this.label8.Location = new System.Drawing.Point(37, 217);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(58, 25);
             this.label8.TabIndex = 5;
@@ -181,7 +185,7 @@
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            this.label7.Location = new System.Drawing.Point(32, 279);
+            this.label7.Location = new System.Drawing.Point(37, 284);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(104, 25);
             this.label7.TabIndex = 4;
@@ -192,7 +196,7 @@
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            this.label6.Location = new System.Drawing.Point(32, 22);
+            this.label6.Location = new System.Drawing.Point(37, 27);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(34, 25);
             this.label6.TabIndex = 3;
@@ -203,7 +207,7 @@
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            this.label5.Location = new System.Drawing.Point(32, 351);
+            this.label5.Location = new System.Drawing.Point(37, 356);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(70, 25);
             this.label5.TabIndex = 2;
@@ -215,7 +219,7 @@
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            this.label4.Location = new System.Drawing.Point(32, 146);
+            this.label4.Location = new System.Drawing.Point(37, 151);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(224, 25);
             this.label4.TabIndex = 1;
@@ -226,11 +230,19 @@
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            this.label3.Location = new System.Drawing.Point(32, 84);
+            this.label3.Location = new System.Drawing.Point(37, 89);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(72, 25);
             this.label3.TabIndex = 0;
             this.label3.Text = "Nome";
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Location = new System.Drawing.Point(385, 21);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(100, 85);
+            this.pictureBox1.TabIndex = 21;
+            this.pictureBox1.TabStop = false;
             // 
             // FrmPerfil
             // 
@@ -250,6 +262,7 @@
             this.pnlUsuario.PerformLayout();
             this.pnlInfo.ResumeLayout(false);
             this.pnlInfo.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -272,5 +285,6 @@
         private System.Windows.Forms.Label lblDtFunc;
         private System.Windows.Forms.Label lblCepFunc;
         private System.Windows.Forms.Label lblFuncID;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }

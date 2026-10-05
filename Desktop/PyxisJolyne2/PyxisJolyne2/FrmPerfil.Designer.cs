@@ -65,9 +65,9 @@
             // 
             this.pnlUsuario.Controls.Add(this.lblUsuFunc);
             this.pnlUsuario.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnlUsuario.Location = new System.Drawing.Point(0, 0);
+            this.pnlUsuario.Location = new System.Drawing.Point(20, 0);
             this.pnlUsuario.Name = "pnlUsuario";
-            this.pnlUsuario.Size = new System.Drawing.Size(904, 157);
+            this.pnlUsuario.Size = new System.Drawing.Size(864, 157);
             this.pnlUsuario.TabIndex = 21;
             // 
             // label2
@@ -75,19 +75,17 @@
             this.label2.Dock = System.Windows.Forms.DockStyle.Top;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.Snow;
-            this.label2.Location = new System.Drawing.Point(0, 157);
+            this.label2.Location = new System.Drawing.Point(20, 157);
             this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label2.Name = "label2";
             this.label2.Padding = new System.Windows.Forms.Padding(25, 5, 5, 5);
-            this.label2.Size = new System.Drawing.Size(904, 52);
+            this.label2.Size = new System.Drawing.Size(864, 52);
             this.label2.TabIndex = 22;
             this.label2.Text = "Informações do usuário";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // pnlInfo
             // 
-            this.pnlInfo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
             this.pnlInfo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(32)))), ((int)(((byte)(32)))), ((int)(((byte)(57)))));
             this.pnlInfo.Controls.Add(this.lblEmailFunc);
             this.pnlInfo.Controls.Add(this.lblTelFunc);
@@ -101,9 +99,10 @@
             this.pnlInfo.Controls.Add(this.label5);
             this.pnlInfo.Controls.Add(this.label4);
             this.pnlInfo.Controls.Add(this.label3);
-            this.pnlInfo.Location = new System.Drawing.Point(16, 212);
+            this.pnlInfo.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlInfo.Location = new System.Drawing.Point(20, 209);
             this.pnlInfo.Name = "pnlInfo";
-            this.pnlInfo.Size = new System.Drawing.Size(866, 574);
+            this.pnlInfo.Size = new System.Drawing.Size(864, 452);
             this.pnlInfo.TabIndex = 23;
             // 
             // lblEmailFunc
@@ -244,6 +243,7 @@
             this.Controls.Add(this.pnlUsuario);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "FrmPerfil";
+            this.Padding = new System.Windows.Forms.Padding(20, 0, 20, 20);
             this.Text = "FrmPerfil";
             this.Load += new System.EventHandler(this.FrmPerfil_Load);
             this.pnlUsuario.ResumeLayout(false);

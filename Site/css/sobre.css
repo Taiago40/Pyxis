@@ -6,7 +6,8 @@
 
 .c1 h1{
     margin-bottom: 15px;
-    font-size: 3rem;
+    font-size: 2.8rem;
+    line-height: 1.5;
 }
 .c1 h1 span{
     color: #1F3AA9;
@@ -25,25 +26,46 @@
 .caixa{
     display: flex;
     gap: 15px;
+    align-items: stretch;
+    flex-wrap: wrap;
 }
 
 .caixa div, .objetivos{
-    background-color: rgba(219, 219, 219, 0.19);
-    border: 1px solid #dbdbdb;
-    border-radius: 5px;
-    padding: 15px;
+    background-color: rgba(219, 219, 219, 0.1);
+    border: 1px solid #52628d;
+    border-radius: 8px;
+    padding: 25px 20px;
+    box-sizing: border-box;
+    line-height: 1.6;
 }
 
 .caixa div p{
     margin-top: 10px;
     padding: 0 10px;
+    font-size: 1rem;
 }
 
 .c3{
     background: linear-gradient(to bottom right, #121C3C, #021140);
     display: flex;
-    padding: 35px 25px;
-    gap: 10px;
+    padding: 45px 25px;
+    gap: 15px;
+}
+
+.contexto{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contexto h1{
+    font-size: 2.1rem;
+}
+
+.contexto p{
+    margin-top: 15px;
+    font-size: 1.05rem;
+    line-height: 1.5;
 }
 
 .c4{

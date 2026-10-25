@@ -1,99 +1,164 @@
 .c1{
-    background: linear-gradient(to bottom right, #191818, #021140);
+    background-color: #08152F;
     text-align: center;
-    padding: 20px;
+    padding: 40px 20px;
 }
 
 .c1 h1{
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    line-height: 1.2;
     margin-bottom: 10px;
-    font-size: 2.8rem;
 }
 
 form{
-    background: linear-gradient( #021140, #191818);
+    background: linear-gradient(to bottom, #0D2045, #091831);
     text-align: center;
-    padding: 30px 10px;
+    padding: 40px 20px;
 }
 
 form div{
-    color: #dbdbdb;
-    border: 1px solid #dbdbdd;
+    max-width: 900px;
+    color: #DBE4F5;
+    border: 1px solid #52628d;
+    padding: 10px;
+    margin: auto;
 }
 
 .frmMensagem{
+    max-width: 900px;
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    align-items: center;
+    box-sizing: border-box;
+    gap: 12px;
 }
 
 .frmMensagem p{
-    margin-bottom: 15px;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin: 0 0 12px;
 }
 
 .frmMensagem input[type="text"]{
-    background-color: rgba(217, 217, 217, 0.19);
-    border: 1px solid #dbdbdb;
-    padding: 8px 10px;
-    color: #dbdbdb;
-    margin: 5px 30px;
+    width: calc(100% - 60px);
+    background-color: rgba(217, 217, 217, 0.1);
+    border: 1px solid #52628d;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    color: #fff;
+    font-size: 1rem;
+    margin: 0 30px;
     border-radius: 8px;
 }
 
+.frmMensagem input[type="text"]::placeholder {
+    color: #B0BED6;
+}
+
+.frmMensagem input[type="text"]:focus {
+    outline: none;
+    border-color: #00BFFF;
+    box-shadow: 0 0 0 3px rgba(0, 191, 255, 0.12);
+}
+
 .frmMensagem input[type="submit"]{
+    width: calc(100% - 60px);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     background-color: #13386F;
-    border: 2px solid #191818;
+    border: 2px solid #00BFFF;
     border-radius: 8px;
-    padding: 10px;
-    margin: 5px 30px;
+    padding: 12px 16px;
+    margin: 8px;
+    font-size: 1rem;
     color: #dbdbdb;
     font-weight: bold;
+    cursor: pointer;
     transition: ease 0.5s;
 }
 .frmMensagem input[type="submit"]:hover{
-    background-color: #0d1b46;
+    background-color: #087FA3;
     color: #fff;
 }
 
 .c3{
     background: linear-gradient(to right ,#120750, #1B50C2);
     text-align: center;
-    padding: 20px;
+    padding: 40px 20px;
     font-size: 1.3rem;
 }
 
 .c3 h1{
-    font-size: 3.5rem;
-    margin: 5px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.2;
+    margin: 5px 0 15px;
 }
 .c3 p{
     margin: 25px;
 }
 
-.c3 a{
-    display: inline-block;
-    background-color: #13386F;
-    border: 1px solid #00BFFF;
-    border-radius: 10px;
-    text-decoration: none;
-    color: #dbdbdb;
-    margin: 10px;
-    width: 250px;
-    padding: 10px;
-    font-weight: bold;
-}
+.c3 a,
 .c3 input[type="button"] {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    width: 250px;
+    min-height: 48px;
+    box-sizing: border-box;
     background-color: #13386F;
     border: 1px solid #00BFFF;
     border-radius: 10px;
     text-decoration: none;
-    color: #dbdbdb;
-    margin: 10px;
-    width: 250px;
-    padding: 15px;
+    color: #FFFFFF;
+    margin: 8px;
+    padding: 12px 16px;
+    font-family: inherit;
+    font-size: 1rem;
     font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.25s ease,
+                border-color 0.25s ease,
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
 }
-.c3 a:hover, input[type="button"]:hover{
-    background-color: #4F66DA;
-    border-color: #4F66DA;
+
+.c3 a:hover,
+.c3 input[type="button"]:hover {
+    background-color: #087FA3;
+    border-color: #087FA3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 191, 255, 0.2);
+}
+
+
+@media (max-width: 600px) {
+    .c1 {
+        padding: 30px 15px;
+    }
+
+    form {
+        padding: 30px 15px;
+    }
+
+    .frmMensagem input[type="text"] {
+        width: 100%;
+        max-width: 600px;
+        margin: 0;
+    }
+
+    .frmMensagem input[type="submit"],
+    .c3 a,
+    .c3 input[type="button"] {
+        width: 100%;
+        max-width: 320px;
+        margin: 6px auto;
+    }
+
+    .c3 {
+        padding: 30px 15px;
+    }
 }

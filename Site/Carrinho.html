@@ -111,10 +111,7 @@
             CARRINHO VAZIO
             ========================================== -->
 
-        <div
-            id="carrinhoVazio"
-            style="display: none;"
-        >
+        <div id="carrinhoVazio" class="carrinhoVazio" style="display: none;">
 
             <h1>
                 Carrinho vazio
@@ -124,10 +121,8 @@
                 Você ainda não adicionou nenhum produto no carrinho.
             </p>
 
-            <a href="Produto.html">
-                <button type="button">
-                    Ver produto
-                </button>
+            <a href="Produto.html" class="botao">
+                Ver produto
             </a>
 
         </div>
@@ -137,7 +132,7 @@
             CARRINHO
             ========================================== -->
 
-        <div id="carrinhoConteudo">
+        <div id="carrinhoConteudo" class="carrinhoConteudo">
 
             <h1>
                 Carrinho de Compras
@@ -147,6 +142,10 @@
                 0 itens
             </p>
 
+            <div class="areaCarrinho">
+
+
+            </div>
 
             <!-- PRODUTOS -->
 
@@ -159,47 +158,38 @@
                 RESUMO
                 ====================================== -->
 
-            <div>
+            <div class="resumoCarrinho">
 
-                <h1>
+                <h2>
                     Resumo do pedido
-                </h1>
+                </h2>
 
+                <div class="linhaResumo">
+                    <p>Subtotal</p>
+                    <label id="subtotal">R$ 0,00</label>
+                </div>
 
-                <p>
-                    Subtotal
-                </p>
+                <div class="linhaResumo">
+                    <p>
+                        Frete
+                    </p>
+    
+                    <label id="frete">
+                        R$ 0,00
+                    </label>
+                </div>
 
-                <label id="subtotal">
-                    R$ 0,00
-                </label>
+                <div class="linhaResumo">
+                    <p>
+                        Total
+                    </p>
+    
+                    <label id="total">
+                        R$ 0,00
+                    </label>
+                </div>
 
-
-                <p>
-                    Frete
-                </p>
-
-                <label id="frete">
-                    R$ 0,00
-                </label>
-
-
-                <p>
-                    -----------------------
-                </p>
-
-
-                <p>
-                    Total
-                </p>
-
-                <label id="total">
-                    R$ 0,00
-                </label>
-
-
-                <br>
-                <br>
+                
 
 
                 <button

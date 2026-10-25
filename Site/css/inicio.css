@@ -11,6 +11,7 @@
 }
 
 .c1 h1{
+    font-family: "Segoe UI", Arial, sans-serif;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -55,6 +56,7 @@
 }
 
 .c2 h1{
+    font-family: "Segoe UI", Arial, sans-serif;
     font-size: clamp(3rem, 3.5rem, 3.51rem);
     margin-bottom: 20px;
 }
@@ -113,6 +115,7 @@
     font-size: 1.3rem;
 }
 .c3 h1{
+    font-family: "Segoe UI", Arial, sans-serif;
     font-size: 3.5rem;
     margin: 5px;
 }

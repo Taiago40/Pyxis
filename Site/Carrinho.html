@@ -113,6 +113,7 @@
 
         <div id="carrinhoVazio" class="carrinhoVazio" style="display: none;">
 
+            <img src="imagens/carros.png" alt="img carrinho" class="imgCarrinhoVazio">
             <h1>
                 Carrinho vazio
             </h1>
@@ -144,69 +145,65 @@
 
             <div class="areaCarrinho">
 
-
-            </div>
-
-            <!-- PRODUTOS -->
-
-            <div id="listaCarrinho">
-
-            </div>
-
-
-            <!-- ======================================
-                RESUMO
-                ====================================== -->
-
-            <div class="resumoCarrinho">
-
-                <h2>
-                    Resumo do pedido
-                </h2>
-
-                <div class="linhaResumo">
-                    <p>Subtotal</p>
-                    <label id="subtotal">R$ 0,00</label>
-                </div>
-
-                <div class="linhaResumo">
-                    <p>
-                        Frete
-                    </p>
+                <!-- PRODUTOS -->
     
-                    <label id="frete">
-                        R$ 0,00
-                    </label>
-                </div>
-
-                <div class="linhaResumo">
-                    <p>
-                        Total
-                    </p>
+                <div id="listaCarrinho">
     
-                    <label id="total">
-                        R$ 0,00
-                    </label>
                 </div>
-
-                
-
-
-                <button
-                    type="button"
-                    onclick="realizarPagamento()"
-                >
-                    Finalizar Compra
-                </button>
-
-
-                <a href="Produto.html">
-
-                    <button type="button">
-                        Continuar Comprando
+    
+    
+                <!-- ======================================
+                    RESUMO
+                    ====================================== -->
+    
+                <div class="resumoCarrinho">
+    
+                    <h2>
+                        Resumo do pedido
+                    </h2>
+    
+                    <div class="linhaResumo">
+                        <p>Subtotal</p>
+                        <label id="subtotal">R$ 0,00</label>
+                    </div>
+    
+                    <div class="linhaResumo">
+                        <p>
+                            Frete
+                        </p>
+        
+                        <label id="frete">
+                            R$ 0,00
+                        </label>
+                    </div>
+    
+                    <div class="linhaResumo">
+                        <p>
+                            Total
+                        </p>
+        
+                        <label id="total">
+                            R$ 0,00
+                        </label>
+                    </div>
+    
+    
+    
+    
+                    <button
+                        type="button"
+                        onclick="realizarPagamento()"
+                    >
+                        Finalizar Compra
                     </button>
+    
+    
+                    <a href="Produto.html" class="botaoSecundario">
+                        Continuar Comprando
+                    </a>
 
-                </a>
+                </div>
+
 
             </div>
 

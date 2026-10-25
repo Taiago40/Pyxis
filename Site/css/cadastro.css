@@ -1,7 +1,12 @@
 main{
-    background: linear-gradient(#021140, #191818); 
+    background: linear-gradient(
+        to bottom,
+        #06122B,
+        #091A38,
+        #0D2042
+    );
     display: flex;
-    padding: 30px 20px;
+    padding: 35px;
     justify-content: center;
 }
 
@@ -24,7 +29,8 @@ main{
 }
 
 .card{
-    border: 1px solid #dbdbdb;
+    background-color: #101A3051;
+    border: 1px solid #435779;
     border-radius: 15px;
     margin: auto;
     padding: 25px;
@@ -37,16 +43,25 @@ main{
 }
 
 .card input{
-    background-color: rgba(217, 217, 217, 0.19);
-    border: 1px solid #dbdbdb;
+    background-color: rgba(217, 217, 217, 0.1);
+    border: 1px solid #52627D;
     padding: 10px;
     color: #dbdbdb;
     border-radius: 8px;
     width: 100%;
-    font-size: 1rem;
+    font-size: 1rem;transition: border-color 0.25s ease,
+                box-shadow 0.25s ease,
+                background-color 0.25s ease;
 }
 
-button{
+.card input:focus{
+    outline: none;
+    border-color: #00BFFF;
+    background-color: rgba(0, 191, 255, 0.07);
+    box-shadow: 0 0 0 3px rgba(0, 191, 255, 0.15);
+}
+
+.card button{
     width: 100%;
     background-color: #00BFFF;
     font-size: 1.1rem;
@@ -60,7 +75,7 @@ button{
     transition: background-color 0.5s ease;
 }
 
-button:hover{
+.card button:hover{
     background-color: #097b9e;
     color: #cfcfcf;
 }

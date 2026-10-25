@@ -10,6 +10,7 @@ body {
     display: flex;
     flex-direction: column;
     background-color: black;
+    font-family: 'Segoe UI', Arial, sans-serif;
 }
 
 header {
@@ -27,9 +28,13 @@ header img {
 }
 
 h1, h2, h3{
+    font-weight: 700;
     color: #ebebeb
 }
 p{
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.7;
     color: #e4e4e4;
 }
 
@@ -59,10 +64,12 @@ nav a {
     color: #e2e2e2;
     border-radius: 5px;
     transition: 0.3s;
+    font-weight: 600;
+    transition: background-color 0.2 ease;
 }
 
 nav a:hover {
-    background-color: #4F66DA;
+    background-color: #496bc3;
 }
 
 .entrar {
@@ -105,6 +112,7 @@ main{
 footer{
     background-color: #191818;
     padding: 20px 30px;    
+    line-height: 1.7;
 }
 
 .footer-cima{

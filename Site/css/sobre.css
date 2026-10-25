@@ -1,7 +1,7 @@
 .c1{
     background: linear-gradient(to bottom right, #191818, #021140);
     text-align: center;
-    padding: 20px;
+    padding: 35px 20px;
 }
 
 .c1 h1{
@@ -19,7 +19,7 @@
 .c2{
     background: linear-gradient(to bottom right,#021140, #191818);
     text-align: center;
-    padding: 20px;
+    padding: 35px 20px;
 }
 
 .caixa{
@@ -42,14 +42,14 @@
 .c3{
     background: linear-gradient(to bottom right, #121C3C, #021140);
     display: flex;
-    padding: 20px;
+    padding: 35px 25px;
     gap: 10px;
 }
 
 .c4{
     background: linear-gradient(to right, #120750, #1B50C2);
     text-align: center;
-    padding: 20px;
+    padding: 35px 20px;
 }
 
 .c3 h1,.c4 h1, .c4 p{
@@ -64,12 +64,15 @@
     background-color: #13386F;
     border: 1px solid #00BFFF;
     border-radius: 8px;
-    width: 200px;
-    padding: 10px;
-    margin: 15px;
+    width: 450px;
+    padding: 12px 16px;
+    margin: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
 }
 
 .c4 a:hover{
-    background-color: #4F66DA;
-    border-color: #4F66DA;
+    background-color: #087FA3;
+    border-color: #087FA3;
 }

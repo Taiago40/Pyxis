@@ -1,7 +1,7 @@
 .c1{
     background: linear-gradient(to bottom right, #191818, #021140);
     text-align: center;
-    padding: 20px 30px;
+    padding: 50px 30px;
 }
 
 .c1 h1{
@@ -27,18 +27,28 @@
 .caixas{
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .caixa{
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: rgba(219, 219, 219, 0.19);
-    border: 1px solid #fff;
+    background-color: rgba(219, 219, 219, 0.14);
+    border: 1px solid #52628d;
     gap: 10px;
-    margin: 10px;
     border-radius: 5px;
-    padding: 10px;
-    width: 300px;
+    padding: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+@media (max-width: 720px) {
+    .caixas{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
 }

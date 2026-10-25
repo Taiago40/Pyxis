@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <link
+        rel="stylesheet"
+        href="css/geral.css">
+
+    <script
+        src="js/conexoes.js"
+        defer>
+    </script>
+
+    <title>Meu Perfil - Pyxis</title>
+
+</head>
+
+<body>
+
+<header>
+
+    <img
+        src="imagens/LogoPyxis.jpeg"
+        alt="Logo da empresa">
+
+
+    <nav>
+
+        <ul class="nav-list">
+
+            <li class="menu">
+                <a href="index.html">
+                    Início
+                </a>
+            </li>
+
+            <li class="menu">
+                <a href="Produto.html">
+                    Produto
+                </a>
+            </li>
+
+            <li class="menu">
+                <a href="Recursos.html">
+                    Recursos
+                </a>
+            </li>
+
+            <li class="menu">
+                <a href="Sobre.html">
+                    Sobre
+                </a>
+            </li>
+
+            <li class="menu">
+                <a href="FAQ.html">
+                    FAQ
+                </a>
+            </li>
+
+            <li class="menu">
+                <a href="Contato.html">
+                    Contato
+                </a>
+            </li>
+
+        </ul>
+
+
+        <div class="funcoes">
+
+            <a href="Carrinho.html">
+                🛒
+            </a>
+
+            <a
+                href="perfil.html"
+                class="entrar"
+                id="botaoUsuario">
+
+                👤 Meu Perfil
+
+            </a>
+
+
+            <button class="menu-burguer">
+
+                <span class="l1"></span>
+                <span class="l2"></span>
+                <span class="l3"></span>
+
+            </button>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <h1>
+        Meu Perfil
+    </h1>
+
+
+    <div>
+
+        <label for="usu">
+            Nome de usuário
+        </label>
+
+        <input
+            id="usu"
+            type="text"
+            disabled>
+
+        <button
+            type="button"
+            onclick="habilitarCampo('usu')">
+
+            Alterar
+
+        </button>
+
+    </div>
+
+
+    <div>
+
+        <label for="nome">
+            Nome completo
+        </label>
+
+        <input
+            id="nome"
+            type="text"
+            disabled>
+
+        <button
+            type="button"
+            onclick="habilitarCampo('nome')">
+
+            Alterar
+
+        </button>
+
+    </div>
+
+
+    <div>
+
+        <label for="email">
+            E-mail
+        </label>
+
+        <input
+            id="email"
+            type="email"
+            disabled>
+
+        <button
+            type="button"
+            onclick="habilitarCampo('email')">
+
+            Alterar
+
+        </button>
+
+    </div>
+
+
+    <div>
+
+        <label for="telefone">
+            Telefone
+        </label>
+
+        <input
+            id="telefone"
+            type="tel"
+            disabled>
+
+        <button
+            type="button"
+            onclick="habilitarCampo('telefone')">
+
+            Alterar
+
+        </button>
+
+    </div>
+
+
+    <div>
+
+        <label for="cep">
+            CEP
+        </label>
+
+        <input
+            id="cep"
+            type="text"
+            disabled>
+
+        <button
+            type="button"
+            onclick="habilitarCampo('cep')">
+
+            Alterar
+
+        </button>
+
+    </div>
+
+
+    <div>
+
+        <label for="endereco">
+            Endereço
+        </label>
+
+        <input
+            id="endereco"
+            type="text"
+            disabled>
+
+        <button
+            type="button"
+            onclick="habilitarCampo('endereco')">
+
+            Alterar
+
+        </button>
+
+    </div>
+
+
+    <div>
+
+        <button
+            type="button"
+            onclick="atualizarCliente()">
+
+            Salvar alterações
+
+        </button>
+
+    </div>
+
+
+    <div>
+
+        <button type="button" onclick="solicitarAlteracaoSenha()">
+            Atualizar senha
+        </button>
+
+    </div>
+
+
+    <div>
+
+        <button
+            type="button"
+            onclick="excluirCliente()">
+
+            Excluir conta
+
+        </button>
+
+    </div>
+
+</main>
+
+
+<footer>
+
+    <div class="footer-cima">
+
+        <div class="cima">
+
+            <h1>
+                Pyxis
+            </h1>
+
+            <p>
+                Tecnologia de rastreamento e monitoramento
+                de última geração para proteger o que é
+                mais importante para você.
+            </p>
+
+        </div>
+
+
+        <div class="cima">
+
+            <h1>
+                Empresa
+            </h1>
+
+            <a href="Sobre.html">
+                Sobre
+            </a>
+
+            <a href="FAQ.html">
+                FAQ
+            </a>
+
+            <a href="Contato.html">
+                Contato
+            </a>
+
+        </div>
+
+
+        <div class="cima">
+
+            <h1>
+                Contato
+            </h1>
+
+            <p>
+                contato@pyxis.com<br>
+                (11) XXXXX-XXXX<br>
+                São Paulo - SP
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-baixo">
+
+        <p>
+            ©2026 Pyxis.
+            Todos os direitos reservados.
+        </p>
+
+
+        <div class="chat">
+
+            <div>
+
+                <h1>
+                    Suporte
+                </h1>
+
+            </div>
+
+            <div></div>
+
+
+            <form
+                action="php/mensagens.php"
+                method="POST">
+
+                <input
+                    type="text"
+                    name="mensagem"
+                    placeholder="Digite sua mensagem...">
+
+                <input
+                    type="submit"
+                    value="📤">
+
+            </form>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="js/menu.js"></script>
+
+</body>
+
+</html>

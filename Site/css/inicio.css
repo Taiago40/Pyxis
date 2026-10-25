@@ -1,0 +1,182 @@
+.c1{
+    background: radial-gradient(ellipse at center, rgba(128, 116, 237, 0.7) 0%, #6378be 25%, #22377d 50%, #191818 75%);
+    padding: 50px 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-size: 1.3rem;
+}
+
+.c1 h1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.c1 h1 span{
+    color: #191818;
+    font-size: 3.8rem;
+}
+
+.c1 button{
+    background-color: rgba(217, 217, 217, 0.28);
+    border: 1px solid #fff;
+    padding: 12px 28px;
+    margin: 5px;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.25s ease,
+                border-color 0.25s ease,
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.c1 button:hover{
+    background-color:#00BFFF;
+    border-color: #00BFFF;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 191, 255, 0.25);
+}
+
+
+.c2{
+    background: linear-gradient(#191818, #021140, #07162d);
+    padding: 45px 25px;
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+.c2 h1{
+    font-size: clamp(3rem, 3.5rem, 3.51rem);
+    margin-bottom: 20px;
+}
+
+
+.recursos, .lista {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 35px 0;
+}
+
+.recursos div{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    background-color: rgba(217, 217, 217, 0.12);
+    border: 1px solid #52658d;
+    border-radius: 10px;
+    padding: 25px 20px;
+    gap: 18px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.lista div{
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    background-color: rgba(217, 217, 217, 0.12);
+    border: 1px solid #52658d;
+    border-radius: 12px;
+    width: 220px;
+    gap: 15px;
+    overflow: hidden;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+.list div img{
+    display: block;
+    max-width: 100%;
+    max-height: 80px;
+    object-fit: contain;
+}
+
+.c3{
+    background: linear-gradient(to right ,#120750, #1B50C2);
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 1.3rem;
+}
+.c3 h1{
+    font-size: 3.5rem;
+    margin: 5px;
+}
+.c3 p{
+    margin: 15px 0 25px;
+}
+.c3 a:hover{
+    background-color: #087FA3;
+    border-color: #087FA3;
+    box-shadow: 0 4px 12px rgba(0, 191, 255, 0.2);
+}
+
+.c3 a{
+    display: inline-block;
+    background-color: #13386F;
+    border: 1px solid #00BFFF;
+    border-radius: 10px;
+    text-decoration: none;
+    text-align: center;
+    color: #dbdbdb;
+    margin: 10px;
+    width: 250px;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background-color 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+@media (max-width: 720px) {
+
+    .c1 {
+        padding: 35px 20px;
+        gap: 20px;
+        font-size: 1rem;
+    }
+
+    .c1 h1, .c1 h1 span {
+        font-size: 2.5rem;
+    }
+
+    .c2, .c3 {
+        font-size: 1rem;
+        padding: 20px 15px;
+    }
+
+    .c2 h1, .c3 h1 {
+        font-size: 2rem;
+    }
+
+    .recursos div {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .lista div {
+        max-width: 100%;
+        padding: 18px;
+    }
+
+    .c3 a {
+        width: 100%;
+        max-width: 320px;
+        margin: 6px auto;
+    }
+} 

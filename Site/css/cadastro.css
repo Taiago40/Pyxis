@@ -1,0 +1,94 @@
+main{
+    background: linear-gradient(#021140, #191818); 
+    display: flex;
+    padding: 30px 20px;
+    justify-content: center;
+}
+
+.card h1{
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.card p{
+    font-size: 1.05rem;
+    text-align: center;
+}
+
+.card h2{
+    font-size: 1.15rem;
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.card{
+    border: 1px solid #dbdbdb;
+    border-radius: 15px;
+    margin: auto;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 450px;
+    box-sizing: border-box;
+}
+
+.card input{
+    background-color: rgba(217, 217, 217, 0.19);
+    border: 1px solid #dbdbdb;
+    padding: 10px;
+    color: #dbdbdb;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 1rem;
+}
+
+button{
+    width: 100%;
+    background-color: #00BFFF;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #fff;
+    border: 0;
+    border-radius: 8px;
+    padding: 12px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+button:hover{
+    background-color: #097b9e;
+    color: #cfcfcf;
+}
+
+span{
+    color: #dbdbdb;
+}
+
+.card a {
+    color: #00BFFF;
+    font-size: 1rem;
+    text-align: center;
+    text-decoration: none;
+}
+
+.card a:hover{
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    main {
+        padding: 20px 12px;
+    }
+
+    .card {
+        padding: 20px 16px;
+    }
+
+    .card h1 {
+        font-size: 1.6rem;
+    }
+}

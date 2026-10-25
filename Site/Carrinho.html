@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/geral.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/carrinho.css"
+    >
+
+    <title>Pyxis</title>
+
+</head>
+
+<body>
+
+    <header>
+
+        <img
+            src="imagens/LogoPyxis.jpeg"
+            alt="Logo da empresa"
+        >
+
+        <nav>
+
+            <ul class="nav-list">
+
+                <li class="menu">
+                    <a href="index.html">
+                        Início
+                    </a>
+                </li>
+
+                <li class="menu">
+                    <a href="Produto.html">
+                        Produto
+                    </a>
+                </li>
+
+                <li class="menu">
+                    <a href="Recursos.html">
+                        Recursos
+                    </a>
+                </li>
+
+                <li class="menu">
+                    <a href="Sobre.html">
+                        Sobre
+                    </a>
+                </li>
+
+                <li class="menu">
+                    <a href="FAQ.html">
+                        FAQ
+                    </a>
+                </li>
+
+                <li class="menu">
+                    <a href="Contato.html">
+                        Contato
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <div class="funcoes">
+
+                <a href="Carrinho.html">
+                    🛒
+                </a>
+
+                <a
+                    href="Entrar.html"
+                    class="entrar"
+                    id="botaoUsuario"
+                >
+                    👤 Entrar
+                </a>
+
+                <button class="menu-burguer">
+
+                    <span class="l1"></span>
+                    <span class="l2"></span>
+                    <span class="l3"></span>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ==========================================
+            CARRINHO VAZIO
+            ========================================== -->
+
+        <div
+            id="carrinhoVazio"
+            style="display: none;"
+        >
+
+            <h1>
+                Carrinho vazio
+            </h1>
+
+            <p>
+                Você ainda não adicionou nenhum produto no carrinho.
+            </p>
+
+            <a href="Produto.html">
+                <button type="button">
+                    Ver produto
+                </button>
+            </a>
+
+        </div>
+
+
+        <!-- ==========================================
+            CARRINHO
+            ========================================== -->
+
+        <div id="carrinhoConteudo">
+
+            <h1>
+                Carrinho de Compras
+            </h1>
+
+            <p id="quanti_itens">
+                0 itens
+            </p>
+
+
+            <!-- PRODUTOS -->
+
+            <div id="listaCarrinho">
+
+            </div>
+
+
+            <!-- ======================================
+                RESUMO
+                ====================================== -->
+
+            <div>
+
+                <h1>
+                    Resumo do pedido
+                </h1>
+
+
+                <p>
+                    Subtotal
+                </p>
+
+                <label id="subtotal">
+                    R$ 0,00
+                </label>
+
+
+                <p>
+                    Frete
+                </p>
+
+                <label id="frete">
+                    R$ 0,00
+                </label>
+
+
+                <p>
+                    -----------------------
+                </p>
+
+
+                <p>
+                    Total
+                </p>
+
+                <label id="total">
+                    R$ 0,00
+                </label>
+
+
+                <br>
+                <br>
+
+
+                <button
+                    type="button"
+                    onclick="realizarPagamento()"
+                >
+                    Finalizar Compra
+                </button>
+
+
+                <a href="Produto.html">
+
+                    <button type="button">
+                        Continuar Comprando
+                    </button>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <div class="footer-cima">
+
+            <div class="cima">
+                <h1>
+                    Pyxis
+                </h1>
+
+                <p>
+                    Tecnologia de rastreamento e monitoramento
+                    de ultima geração para proteger o que é
+                    mais importante para você.
+                </p>
+            </div>
+
+
+            <div class="cima">
+
+                <h1>
+                    Empresa
+                </h1>
+
+                <a href="Sobre.html">
+                    Sobre
+                </a>
+
+                <a href="FAQ.html">
+                    FAQ
+                </a>
+
+                <a href="Contato.html">
+                    Contato
+                </a>
+
+            </div>
+
+
+            <div class="cima">
+
+                <h1>
+                    Contato
+                </h1>
+
+                <p>
+                    contato@pyxis.com<br>
+                    (11)<br>
+                    São Paulo, SP - Brasil
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-baixo">
+
+            <p>
+                @2026 Pyxis. Todos os direitos reservados.
+                Projeto TCC - Ensino Médio.
+            </p>
+
+
+            <div class="chat">
+                <div class="chat-topo">
+                    <h1>Suporte</h1>
+                    <button class="fechar-chat">✕</button>
+                </div>
+
+                <div class="chat-mensagens">
+                    
+                </div>
+
+                <form id="formChat">
+                    <input type="text" name="mensagem" placeholder="Digite sua mensagem...">
+                    <input type="submit" value="📤">
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/conexoes.js" defer></script>
+    <script src="js/menu.js"></script>
+    <script src="js/btnSuporte.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+
+</html>

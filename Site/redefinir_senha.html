@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Redefinir senha - Pyxis</title>
+
+</head>
+
+
+<body>
+
+    <h1>
+        Alterar senha
+    </h1>
+
+
+    <form id="formRedefinirSenha">
+
+        <label for="novaSenha">
+            Nova senha:
+        </label>
+
+        <input
+            type="password"
+            id="novaSenha"
+            minlength="6"
+            required
+        >
+
+
+        <br><br>
+
+
+        <label for="confirmarSenha">
+            Confirmar nova senha:
+        </label>
+
+        <input
+            type="password"
+            id="confirmarSenha"
+            minlength="6"
+            required
+        >
+
+
+        <br><br>
+
+
+        <button type="submit">
+            Alterar senha
+        </button>
+
+    </form>
+
+
+    <p id="mensagem"></p>
+
+
+    <script>
+
+        const form =
+            document.getElementById(
+                "formRedefinirSenha"
+            );
+
+
+        const mensagem =
+            document.getElementById(
+                "mensagem"
+            );
+
+
+        // ======================================
+        // PEGAR TOKEN
+        // ======================================
+
+        const parametros =
+            new URLSearchParams(
+                window.location.search
+            );
+
+
+        const token =
+            parametros.get("token");
+
+
+        if (!token) {
+
+            mensagem.textContent =
+                "Link de recuperação inválido.";
+
+            form.style.display =
+                "none";
+        }
+
+
+        // ======================================
+        // ENVIO
+        // ======================================
+
+        form.addEventListener(
+            "submit",
+            async function(event) {
+
+                event.preventDefault();
+
+
+                const novaSenha =
+                    document.getElementById(
+                        "novaSenha"
+                    ).value;
+
+
+                const confirmarSenha =
+                    document.getElementById(
+                        "confirmarSenha"
+                    ).value;
+
+
+                // ==================================
+                // CONFIRMAR SENHAS
+                // ==================================
+
+                if (
+                    novaSenha !==
+                    confirmarSenha
+                ) {
+
+                    mensagem.textContent =
+                        "As senhas não coincidem.";
+
+                    return;
+                }
+
+
+                if (
+                    novaSenha.length < 6
+                ) {
+
+                    mensagem.textContent =
+                        "A senha deve possuir pelo menos 6 caracteres.";
+
+                    return;
+                }
+
+
+                try {
+
+                    const resposta =
+                        await fetch(
+                            "php/cliente/alterar_senha.php",
+                            {
+                                method: "POST",
+
+                                headers: {
+                                    "Content-Type":
+                                        "application/json"
+                                },
+
+                                body:
+                                    JSON.stringify({
+
+                                        token:
+                                            token,
+
+                                        senha:
+                                            novaSenha
+
+                                    })
+                            }
+                        );
+
+
+                    const resultado =
+                        await resposta.json();
+
+
+                    mensagem.textContent =
+                        resultado.mensagem;
+
+
+                    if (
+                        resultado.sucesso
+                    ) {
+
+                        form.style.display =
+                            "none";
+
+
+                        setTimeout(
+                            () => {
+
+                                window.location.href =
+                                    "Entrar.html";
+
+                            },
+                            2000
+                        );
+
+                    }
+
+
+                } catch (erro) {
+
+                    console.error(
+                        "Erro:",
+                        erro
+                    );
+
+
+                    mensagem.textContent =
+                        "Erro ao alterar a senha.";
+                }
+
+            }
+        );
+
+    </script>
+
+</body>
+
+</html>

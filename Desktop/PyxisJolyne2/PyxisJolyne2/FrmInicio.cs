@@ -14,6 +14,7 @@ namespace PyxisJolyne2
     public partial class FrmInicio : Form
     {
         private Form frmAtivo;
+        private DataTable tabelaDispositivos;
         public FrmInicio()
         {
             InitializeComponent(); 
@@ -38,6 +39,7 @@ namespace PyxisJolyne2
 
             DataTable dt = banco.executarSQL("exec listarDispositivos");
 
+            tabelaDispositivos = dt;
             dgvDispositivos.DataSource = dt;
         }
 
@@ -125,9 +127,9 @@ namespace PyxisJolyne2
             Application.Exit();
         }
 
-        public void AbrirConversa(int idConversa)
+        public void AbrirConversa(int idConversa, string nomeCliente)
         {
-            FormShow(new FrmConversa(idConversa));
+            FormShow(new FrmConversa(idConversa, nomeCliente));
         }
 
         private void txtBusca_Enter(object sender, EventArgs e)
@@ -153,5 +155,31 @@ namespace PyxisJolyne2
 
         }
 
+        private void txtBusca_TextChanged(object sender, EventArgs e)
+        {
+            if (tabelaDispositivos == null)
+                return;
+
+            string busca = txtBusca.Text.Trim();
+
+            if (busca == "Busca por id, nome, localização...")
+                busca = "";
+
+            if (busca == "")
+            {
+                dgvDispositivos.DataSource = tabelaDispositivos;
+                return;
+            }
+
+            busca = busca.Replace("'", "''");
+
+            DataView filtro = new DataView(tabelaDispositivos);
+
+            filtro.RowFilter =
+                $"Convert([ID do dispositivo], 'System.String') LIKE '%{busca}%' " +
+                $"OR [Nome Rastreador] LIKE '%{busca}%'";
+
+            dgvDispositivos.DataSource = filtro;
+        }
     }
 }

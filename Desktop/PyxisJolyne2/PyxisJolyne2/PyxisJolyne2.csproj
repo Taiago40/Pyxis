@@ -50,7 +50,14 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="ClsConexao.cs" />
+    <Compile Include="ClsConversa.cs" />
     <Compile Include="ClsUser.cs" />
+    <Compile Include="FrmAdicionarFunc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAdicionarFunc.Designer.cs">
+      <DependentUpon>FrmAdicionarFunc.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmCadDispositivo.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -105,9 +112,12 @@
     <Compile Include="FrmSuporte.Designer.cs">
       <DependentUpon>FrmSuporte.cs</DependentUpon>
     </Compile>
-    <Compile Include="Mensagem.cs" />
+    <Compile Include="ClsMensagem.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FrmAdicionarFunc.resx">
+      <DependentUpon>FrmAdicionarFunc.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FrmCadDispositivo.resx">
       <DependentUpon>FrmCadDispositivo.cs</DependentUpon>
     </EmbeddedResource>

@@ -35,19 +35,28 @@ namespace PyxisJolyne2
 
         private void btnAdicionar_Click(object sender, EventArgs e)
         {
-
+            using (FrmAdicionarFunc formulario = new FrmAdicionarFunc())
+            {
+                formulario.ShowDialog();
+            }
         }
 
         private void txtBusca_Enter(object sender, EventArgs e)
         {
-            txtBusca.Text = "";
-            txtBusca.ForeColor = Color.White;
+            if(txtBusca.Text == "Buscar funcionário...")
+            {
+                txtBusca.Clear();
+                txtBusca.ForeColor = Color.White;
+            }
         }
 
         private void txtBusca_Leave(object sender, EventArgs e)
         {
-            txtBusca.Text = "Buscar funcionário";
-            txtBusca.ForeColor = Color.FromArgb(107, 114, 128);
+            if (string.IsNullOrWhiteSpace(txtBusca.Text))
+            {
+                txtBusca.Text = "Buscar funcionário";
+                txtBusca.ForeColor = Color.FromArgb(107, 114, 128);
+            }
         }
     }
 }

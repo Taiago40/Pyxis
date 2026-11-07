@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmInicio));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             this.pnlMenu = new System.Windows.Forms.Panel();
             this.btnSair = new System.Windows.Forms.Button();
             this.btnPerfil = new System.Windows.Forms.Button();
@@ -48,6 +48,8 @@
             this.pnlListDispositivos = new System.Windows.Forms.Panel();
             this.pnlTabela = new System.Windows.Forms.Panel();
             this.dgvDispositivos = new System.Windows.Forms.DataGridView();
+            this.pnlBusca = new System.Windows.Forms.Panel();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.txtBusca = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
             this.tblCards = new System.Windows.Forms.TableLayoutPanel();
@@ -73,6 +75,8 @@
             this.pnlListDispositivos.SuspendLayout();
             this.pnlTabela.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvDispositivos)).BeginInit();
+            this.pnlBusca.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.tblCards.SuspendLayout();
             this.panel4.SuspendLayout();
             this.panel1.SuspendLayout();
@@ -94,7 +98,7 @@
             this.pnlMenu.Controls.Add(this.pnlLogo);
             this.pnlMenu.Dock = System.Windows.Forms.DockStyle.Left;
             this.pnlMenu.Location = new System.Drawing.Point(0, 0);
-            this.pnlMenu.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnlMenu.Margin = new System.Windows.Forms.Padding(4);
             this.pnlMenu.Name = "pnlMenu";
             this.pnlMenu.Size = new System.Drawing.Size(480, 838);
             this.pnlMenu.TabIndex = 0;
@@ -110,7 +114,7 @@
             this.btnSair.Image = ((System.Drawing.Image)(resources.GetObject("btnSair.Image")));
             this.btnSair.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnSair.Location = new System.Drawing.Point(0, 748);
-            this.btnSair.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnSair.Margin = new System.Windows.Forms.Padding(4);
             this.btnSair.Name = "btnSair";
             this.btnSair.Padding = new System.Windows.Forms.Padding(13, 0, 13, 0);
             this.btnSair.Size = new System.Drawing.Size(480, 71);
@@ -132,7 +136,7 @@
             this.btnPerfil.Image = ((System.Drawing.Image)(resources.GetObject("btnPerfil.Image")));
             this.btnPerfil.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnPerfil.Location = new System.Drawing.Point(0, 677);
-            this.btnPerfil.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnPerfil.Margin = new System.Windows.Forms.Padding(4);
             this.btnPerfil.Name = "btnPerfil";
             this.btnPerfil.Padding = new System.Windows.Forms.Padding(13, 0, 13, 0);
             this.btnPerfil.Size = new System.Drawing.Size(480, 71);
@@ -154,7 +158,7 @@
             this.btnFuncionarios.Image = ((System.Drawing.Image)(resources.GetObject("btnFuncionarios.Image")));
             this.btnFuncionarios.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnFuncionarios.Location = new System.Drawing.Point(0, 606);
-            this.btnFuncionarios.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnFuncionarios.Margin = new System.Windows.Forms.Padding(4);
             this.btnFuncionarios.Name = "btnFuncionarios";
             this.btnFuncionarios.Padding = new System.Windows.Forms.Padding(13, 0, 13, 0);
             this.btnFuncionarios.Size = new System.Drawing.Size(480, 71);
@@ -176,7 +180,7 @@
             this.btnSuporte.Image = ((System.Drawing.Image)(resources.GetObject("btnSuporte.Image")));
             this.btnSuporte.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnSuporte.Location = new System.Drawing.Point(0, 535);
-            this.btnSuporte.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnSuporte.Margin = new System.Windows.Forms.Padding(4);
             this.btnSuporte.Name = "btnSuporte";
             this.btnSuporte.Padding = new System.Windows.Forms.Padding(13, 0, 13, 0);
             this.btnSuporte.Size = new System.Drawing.Size(480, 71);
@@ -198,7 +202,7 @@
             this.btnClientes.Image = ((System.Drawing.Image)(resources.GetObject("btnClientes.Image")));
             this.btnClientes.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnClientes.Location = new System.Drawing.Point(0, 464);
-            this.btnClientes.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnClientes.Margin = new System.Windows.Forms.Padding(4);
             this.btnClientes.Name = "btnClientes";
             this.btnClientes.Padding = new System.Windows.Forms.Padding(13, 0, 13, 0);
             this.btnClientes.Size = new System.Drawing.Size(480, 71);
@@ -220,7 +224,7 @@
             this.btnPedidos.Image = ((System.Drawing.Image)(resources.GetObject("btnPedidos.Image")));
             this.btnPedidos.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnPedidos.Location = new System.Drawing.Point(0, 393);
-            this.btnPedidos.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnPedidos.Margin = new System.Windows.Forms.Padding(4);
             this.btnPedidos.Name = "btnPedidos";
             this.btnPedidos.Padding = new System.Windows.Forms.Padding(13, 0, 13, 0);
             this.btnPedidos.Size = new System.Drawing.Size(480, 71);
@@ -242,7 +246,7 @@
             this.btnCadDispositivo.Image = ((System.Drawing.Image)(resources.GetObject("btnCadDispositivo.Image")));
             this.btnCadDispositivo.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnCadDispositivo.Location = new System.Drawing.Point(0, 322);
-            this.btnCadDispositivo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnCadDispositivo.Margin = new System.Windows.Forms.Padding(4);
             this.btnCadDispositivo.Name = "btnCadDispositivo";
             this.btnCadDispositivo.Padding = new System.Windows.Forms.Padding(13, 0, 13, 0);
             this.btnCadDispositivo.Size = new System.Drawing.Size(480, 71);
@@ -264,7 +268,7 @@
             this.btnDashboard.Image = ((System.Drawing.Image)(resources.GetObject("btnDashboard.Image")));
             this.btnDashboard.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnDashboard.Location = new System.Drawing.Point(0, 251);
-            this.btnDashboard.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnDashboard.Margin = new System.Windows.Forms.Padding(4);
             this.btnDashboard.Name = "btnDashboard";
             this.btnDashboard.Padding = new System.Windows.Forms.Padding(13, 0, 13, 0);
             this.btnDashboard.Size = new System.Drawing.Size(480, 71);
@@ -280,7 +284,7 @@
             this.pnlLogo.Controls.Add(this.imgLogo);
             this.pnlLogo.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlLogo.Location = new System.Drawing.Point(0, 0);
-            this.pnlLogo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnlLogo.Margin = new System.Windows.Forms.Padding(4);
             this.pnlLogo.Name = "pnlLogo";
             this.pnlLogo.Size = new System.Drawing.Size(480, 251);
             this.pnlLogo.TabIndex = 0;
@@ -289,7 +293,7 @@
             // 
             this.imgLogo.Dock = System.Windows.Forms.DockStyle.Top;
             this.imgLogo.Location = new System.Drawing.Point(0, 0);
-            this.imgLogo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.imgLogo.Margin = new System.Windows.Forms.Padding(4);
             this.imgLogo.Name = "imgLogo";
             this.imgLogo.Size = new System.Drawing.Size(480, 225);
             this.imgLogo.TabIndex = 0;
@@ -300,7 +304,7 @@
             this.pnlForm.Controls.Add(this.frmDashboard);
             this.pnlForm.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlForm.Location = new System.Drawing.Point(480, 0);
-            this.pnlForm.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnlForm.Margin = new System.Windows.Forms.Padding(4);
             this.pnlForm.Name = "pnlForm";
             this.pnlForm.Size = new System.Drawing.Size(1060, 838);
             this.pnlForm.TabIndex = 1;
@@ -335,7 +339,7 @@
             this.pnlListDispositivos.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(40)))), ((int)(((byte)(57)))));
             this.pnlListDispositivos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pnlListDispositivos.Controls.Add(this.pnlTabela);
-            this.pnlListDispositivos.Controls.Add(this.txtBusca);
+            this.pnlListDispositivos.Controls.Add(this.pnlBusca);
             this.pnlListDispositivos.Controls.Add(this.label6);
             this.pnlListDispositivos.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlListDispositivos.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -351,7 +355,7 @@
             this.pnlTabela.Controls.Add(this.dgvDispositivos);
             this.pnlTabela.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlTabela.Location = new System.Drawing.Point(40, 103);
-            this.pnlTabela.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnlTabela.Margin = new System.Windows.Forms.Padding(4);
             this.pnlTabela.Name = "pnlTabela";
             this.pnlTabela.Padding = new System.Windows.Forms.Padding(0, 20, 0, 20);
             this.pnlTabela.Size = new System.Drawing.Size(876, 394);
@@ -365,30 +369,30 @@
             this.dgvDispositivos.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(32)))), ((int)(((byte)(46)))));
             this.dgvDispositivos.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvDispositivos.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
-            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(32)))), ((int)(((byte)(46)))));
-            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvDispositivos.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(32)))), ((int)(((byte)(46)))));
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvDispositivos.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvDispositivos.ColumnHeadersHeight = 45;
             this.dgvDispositivos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(40)))), ((int)(((byte)(57)))));
-            dataGridViewCellStyle6.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle6.ForeColor = System.Drawing.Color.WhiteSmoke;
-            dataGridViewCellStyle6.Padding = new System.Windows.Forms.Padding(10, 5, 0, 5);
-            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.Color.DodgerBlue;
-            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvDispositivos.DefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(40)))), ((int)(((byte)(57)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.WhiteSmoke;
+            dataGridViewCellStyle2.Padding = new System.Windows.Forms.Padding(10, 5, 0, 5);
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.DodgerBlue;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvDispositivos.DefaultCellStyle = dataGridViewCellStyle2;
             this.dgvDispositivos.Dock = System.Windows.Forms.DockStyle.Fill;
             this.dgvDispositivos.EnableHeadersVisualStyles = false;
             this.dgvDispositivos.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(79)))), ((int)(((byte)(89)))), ((int)(((byte)(123)))));
             this.dgvDispositivos.Location = new System.Drawing.Point(0, 20);
-            this.dgvDispositivos.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dgvDispositivos.Margin = new System.Windows.Forms.Padding(4);
             this.dgvDispositivos.Name = "dgvDispositivos";
             this.dgvDispositivos.RowHeadersVisible = false;
             this.dgvDispositivos.RowHeadersWidth = 51;
@@ -396,18 +400,39 @@
             this.dgvDispositivos.Size = new System.Drawing.Size(876, 354);
             this.dgvDispositivos.TabIndex = 0;
             // 
+            // pnlBusca
+            // 
+            this.pnlBusca.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
+            this.pnlBusca.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlBusca.Controls.Add(this.pictureBox1);
+            this.pnlBusca.Controls.Add(this.txtBusca);
+            this.pnlBusca.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlBusca.Location = new System.Drawing.Point(40, 63);
+            this.pnlBusca.Name = "pnlBusca";
+            this.pnlBusca.Size = new System.Drawing.Size(876, 40);
+            this.pnlBusca.TabIndex = 3;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
+            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.pictureBox1.Location = new System.Drawing.Point(4, 4);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(30, 30);
+            this.pictureBox1.TabIndex = 0;
+            this.pictureBox1.TabStop = false;
+            // 
             // txtBusca
             // 
             this.txtBusca.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
-            this.txtBusca.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtBusca.Dock = System.Windows.Forms.DockStyle.Top;
+            this.txtBusca.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtBusca.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtBusca.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
-            this.txtBusca.Location = new System.Drawing.Point(40, 63);
+            this.txtBusca.Location = new System.Drawing.Point(40, 2);
             this.txtBusca.Margin = new System.Windows.Forms.Padding(3, 5, 3, 5);
             this.txtBusca.Multiline = true;
             this.txtBusca.Name = "txtBusca";
-            this.txtBusca.Size = new System.Drawing.Size(876, 40);
+            this.txtBusca.Size = new System.Drawing.Size(831, 35);
             this.txtBusca.TabIndex = 1;
             this.txtBusca.Text = "Busca por id, nome, localização...";
             this.txtBusca.TextChanged += new System.EventHandler(this.txtBusca_TextChanged);
@@ -440,7 +465,7 @@
             this.tblCards.Controls.Add(this.panel3, 2, 0);
             this.tblCards.Dock = System.Windows.Forms.DockStyle.Top;
             this.tblCards.Location = new System.Drawing.Point(0, 100);
-            this.tblCards.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.tblCards.Margin = new System.Windows.Forms.Padding(4);
             this.tblCards.Name = "tblCards";
             this.tblCards.Padding = new System.Windows.Forms.Padding(40, 5, 40, 5);
             this.tblCards.RowCount = 1;
@@ -610,7 +635,7 @@
             this.ClientSize = new System.Drawing.Size(1540, 838);
             this.Controls.Add(this.pnlForm);
             this.Controls.Add(this.pnlMenu);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "FrmInicio";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "FrmInicio";
@@ -623,9 +648,11 @@
             this.frmDashboard.ResumeLayout(false);
             this.panel5.ResumeLayout(false);
             this.pnlListDispositivos.ResumeLayout(false);
-            this.pnlListDispositivos.PerformLayout();
             this.pnlTabela.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvDispositivos)).EndInit();
+            this.pnlBusca.ResumeLayout(false);
+            this.pnlBusca.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.tblCards.ResumeLayout(false);
             this.panel4.ResumeLayout(false);
             this.panel4.PerformLayout();
@@ -674,5 +701,7 @@
         private System.Windows.Forms.TextBox txtBusca;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Panel frmDashboard;
+        private System.Windows.Forms.Panel pnlBusca;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }

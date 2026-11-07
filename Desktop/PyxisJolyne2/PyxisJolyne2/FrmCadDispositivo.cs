@@ -104,5 +104,15 @@ namespace PyxisJolyne2
         {
 
         }
+
+        private void btnCad_Paint(object sender, PaintEventArgs e)
+        {
+            
+        }
+
+        private void txtDet_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

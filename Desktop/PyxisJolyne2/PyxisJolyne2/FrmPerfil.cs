@@ -53,5 +53,38 @@ namespace PyxisJolyne2
                 lblEmailFunc.Text = dt.Rows[0]["emailFunc"].ToString();
             }
         }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void pnlInfo_SizeChanged(object sender, EventArgs e)
+        {
+            foreach (Control item in flpInfo.Controls)
+            {
+                item.Width = flpInfo.ClientSize.Width
+                             - flpInfo.Padding.Horizontal
+                             - SystemInformation.VerticalScrollBarWidth;
+            }
+        }
+
+        private void pnlUsuario_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void FrmPerfil_SizeChanged(object sender, EventArgs e)
+        {
+            btnEditar.Location = new Point(
+                btnEditar.Location.X,
+                pnlInfo.Bottom + 10
+            );
+        }
+
+        private void btnEditar_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

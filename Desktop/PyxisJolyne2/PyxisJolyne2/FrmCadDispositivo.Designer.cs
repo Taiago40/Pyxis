@@ -31,7 +31,6 @@
             this.label1 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.txtDet = new System.Windows.Forms.TextBox();
             this.txtNomeDisp = new System.Windows.Forms.TextBox();
             this.txtId = new System.Windows.Forms.TextBox();
             this.label7 = new System.Windows.Forms.Label();
@@ -40,9 +39,15 @@
             this.label4 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.btnCad = new System.Windows.Forms.Button();
-            this.label8 = new System.Windows.Forms.Label();
+            this.panel2 = new System.Windows.Forms.Panel();
+            this.panel3 = new System.Windows.Forms.Panel();
+            this.panel4 = new System.Windows.Forms.Panel();
+            this.txtDet = new System.Windows.Forms.TextBox();
             this.panel1.SuspendLayout();
             this.groupBox1.SuspendLayout();
+            this.panel2.SuspendLayout();
+            this.panel3.SuspendLayout();
+            this.panel4.SuspendLayout();
             this.SuspendLayout();
             // 
             // label1
@@ -63,7 +68,7 @@
             this.panel1.Controls.Add(this.groupBox1);
             this.panel1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panel1.Location = new System.Drawing.Point(0, 95);
-            this.panel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4);
             this.panel1.Name = "panel1";
             this.panel1.Padding = new System.Windows.Forms.Padding(53, 25, 53, 25);
             this.panel1.Size = new System.Drawing.Size(1205, 743);
@@ -74,16 +79,15 @@
             this.groupBox1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.groupBox1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(28)))), ((int)(((byte)(40)))), ((int)(((byte)(57)))));
-            this.groupBox1.Controls.Add(this.txtDet);
-            this.groupBox1.Controls.Add(this.txtNomeDisp);
-            this.groupBox1.Controls.Add(this.txtId);
+            this.groupBox1.Controls.Add(this.panel4);
+            this.groupBox1.Controls.Add(this.panel3);
+            this.groupBox1.Controls.Add(this.panel2);
             this.groupBox1.Controls.Add(this.label7);
             this.groupBox1.Controls.Add(this.label6);
             this.groupBox1.Controls.Add(this.label5);
             this.groupBox1.Controls.Add(this.label4);
             this.groupBox1.Controls.Add(this.label2);
             this.groupBox1.Controls.Add(this.btnCad);
-            this.groupBox1.Controls.Add(this.label8);
             this.groupBox1.Location = new System.Drawing.Point(35, 27);
             this.groupBox1.Margin = new System.Windows.Forms.Padding(13, 12, 13, 62);
             this.groupBox1.Name = "groupBox1";
@@ -91,23 +95,6 @@
             this.groupBox1.Size = new System.Drawing.Size(1133, 532);
             this.groupBox1.TabIndex = 5;
             this.groupBox1.TabStop = false;
-            // 
-            // txtDet
-            // 
-            this.txtDet.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtDet.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
-            this.txtDet.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtDet.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDet.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
-            this.txtDet.Location = new System.Drawing.Point(32, 320);
-            this.txtDet.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.txtDet.MinimumSize = new System.Drawing.Size(0, 74);
-            this.txtDet.Multiline = true;
-            this.txtDet.Name = "txtDet";
-            this.txtDet.Size = new System.Drawing.Size(1043, 74);
-            this.txtDet.TabIndex = 13;
-            this.txtDet.Text = "Adicione informações adicionais sobre o dispositivo...";
             // 
             // txtNomeDisp
             // 
@@ -117,7 +104,7 @@
             this.txtNomeDisp.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtNomeDisp.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtNomeDisp.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
-            this.txtNomeDisp.Location = new System.Drawing.Point(33, 244);
+            this.txtNomeDisp.Location = new System.Drawing.Point(9, 6);
             this.txtNomeDisp.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtNomeDisp.Multiline = true;
             this.txtNomeDisp.Name = "txtNomeDisp";
@@ -125,6 +112,8 @@
             this.txtNomeDisp.TabIndex = 16;
             this.txtNomeDisp.Tag = "";
             this.txtNomeDisp.Text = "Ex: Chave de casa";
+            this.txtNomeDisp.Enter += new System.EventHandler(this.txtNomeDisp_Enter);
+            this.txtNomeDisp.Leave += new System.EventHandler(this.txtNomeDisp_Leave);
             // 
             // txtId
             // 
@@ -134,13 +123,15 @@
             this.txtId.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtId.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtId.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
-            this.txtId.Location = new System.Drawing.Point(32, 165);
+            this.txtId.Location = new System.Drawing.Point(9, 6);
             this.txtId.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtId.Multiline = true;
             this.txtId.Name = "txtId";
-            this.txtId.Size = new System.Drawing.Size(345, 25);
+            this.txtId.Size = new System.Drawing.Size(441, 25);
             this.txtId.TabIndex = 15;
             this.txtId.Text = "Ex: 1000";
+            this.txtId.Enter += new System.EventHandler(this.txtId_Enter);
+            this.txtId.Leave += new System.EventHandler(this.txtId_Leave);
             // 
             // label7
             // 
@@ -201,25 +192,65 @@
             // 
             this.btnCad.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnCad.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCad.Location = new System.Drawing.Point(33, 418);
+            this.btnCad.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(152)))), ((int)(((byte)(202)))));
+            this.btnCad.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnCad.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCad.ForeColor = System.Drawing.Color.Snow;
+            this.btnCad.Location = new System.Drawing.Point(32, 449);
             this.btnCad.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnCad.Name = "btnCad";
-            this.btnCad.Size = new System.Drawing.Size(1041, 50);
+            this.btnCad.Size = new System.Drawing.Size(1041, 55);
             this.btnCad.TabIndex = 1;
             this.btnCad.Text = "Salvar informações";
-            this.btnCad.UseVisualStyleBackColor = true;
+            this.btnCad.UseVisualStyleBackColor = false;
             this.btnCad.Click += new System.EventHandler(this.btnCad_Click_1);
+            this.btnCad.Paint += new System.Windows.Forms.PaintEventHandler(this.btnCad_Paint);
             // 
-            // label8
+            // panel2
             // 
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(45)))), ((int)(((byte)(62)))), ((int)(((byte)(84)))));
-            this.label8.Location = new System.Drawing.Point(24, 366);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(1353, 50);
-            this.label8.TabIndex = 4;
-            this.label8.Text = "____________________________________";
+            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
+            this.panel2.Controls.Add(this.txtId);
+            this.panel2.Location = new System.Drawing.Point(32, 153);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(453, 37);
+            this.panel2.TabIndex = 17;
+            // 
+            // panel3
+            // 
+            this.panel3.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.panel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
+            this.panel3.Controls.Add(this.txtNomeDisp);
+            this.panel3.Location = new System.Drawing.Point(33, 235);
+            this.panel3.Name = "panel3";
+            this.panel3.Size = new System.Drawing.Size(1041, 37);
+            this.panel3.TabIndex = 18;
+            // 
+            // panel4
+            // 
+            this.panel4.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
+            this.panel4.Controls.Add(this.txtDet);
+            this.panel4.Location = new System.Drawing.Point(33, 320);
+            this.panel4.Name = "panel4";
+            this.panel4.Size = new System.Drawing.Size(1042, 74);
+            this.panel4.TabIndex = 19;
+            // 
+            // txtDet
+            // 
+            this.txtDet.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
+            this.txtDet.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtDet.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtDet.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.txtDet.Location = new System.Drawing.Point(9, 6);
+            this.txtDet.Multiline = true;
+            this.txtDet.Name = "txtDet";
+            this.txtDet.Size = new System.Drawing.Size(1030, 61);
+            this.txtDet.TabIndex = 3;
+            this.txtDet.Text = "Adicione informações adicionais..";
+            this.txtDet.Enter += new System.EventHandler(this.txtDet_Enter);
+            this.txtDet.Leave += new System.EventHandler(this.txtDet_Leave);
             // 
             // FrmCadDispositivo
             // 
@@ -230,13 +261,19 @@
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "FrmCadDispositivo";
             this.Text = "FrmCadDispositivo";
             this.Load += new System.EventHandler(this.FrmCadDispositivo_Load);
             this.panel1.ResumeLayout(false);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
+            this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
+            this.panel3.ResumeLayout(false);
+            this.panel3.PerformLayout();
+            this.panel4.ResumeLayout(false);
+            this.panel4.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -245,7 +282,6 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.GroupBox groupBox1;
-        private System.Windows.Forms.TextBox txtDet;
         private System.Windows.Forms.TextBox txtNomeDisp;
         private System.Windows.Forms.TextBox txtId;
         private System.Windows.Forms.Label label7;
@@ -254,6 +290,9 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Button btnCad;
-        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.Panel panel3;
+        private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.Panel panel4;
+        private System.Windows.Forms.TextBox txtDet;
     }
 }

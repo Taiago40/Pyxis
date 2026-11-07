@@ -12,6 +12,7 @@ namespace PyxisJolyne2
 {
     public partial class FrmFuncionarios : Form
     {
+        private DataTable tabelaFuncionarios;
         public FrmFuncionarios()
         {
             InitializeComponent();
@@ -30,6 +31,8 @@ namespace PyxisJolyne2
             ClsConexao banco = new ClsConexao();
 
             DataTable dt = banco.executarSQL("exec listarFuncionarios");
+
+            tabelaFuncionarios = dt;
             dgvFuncionarios.DataSource = dt;
         }
 
@@ -57,6 +60,33 @@ namespace PyxisJolyne2
                 txtBusca.Text = "Buscar funcionário";
                 txtBusca.ForeColor = Color.FromArgb(107, 114, 128);
             }
+        }
+
+        private void txtBusca_TextChanged(object sender, EventArgs e)
+        {
+            if (tabelaFuncionarios == null)
+                return;
+
+            string busca = txtBusca.Text.Trim();
+
+            if (busca == "Busca por id, nome, localização...")
+                busca = "";
+
+            if (busca == "")
+            {
+                dgvFuncionarios.DataSource = tabelaFuncionarios;
+                return;
+            }
+
+            busca = busca.Replace("'", "''");
+
+            DataView filtro = new DataView(tabelaFuncionarios);
+
+            filtro.RowFilter =
+                $"Convert([ID], 'System.String') LIKE '%{busca}%' " +
+                $"OR [Nome] LIKE '%{busca}%'";
+
+            dgvFuncionarios.DataSource = filtro;
         }
     }
 }

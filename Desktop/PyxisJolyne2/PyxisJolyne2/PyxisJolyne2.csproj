@@ -52,6 +52,7 @@
     <Compile Include="ClsConexao.cs" />
     <Compile Include="ClsConversa.cs" />
     <Compile Include="ClsUser.cs" />
+    <Compile Include="ClsVisual.cs" />
     <Compile Include="FrmAdicionarFunc.cs">
       <SubType>Form</SubType>
     </Compile>

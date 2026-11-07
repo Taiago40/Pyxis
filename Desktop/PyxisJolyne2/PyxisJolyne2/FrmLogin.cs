@@ -6,6 +6,7 @@ using System.Data.SqlClient;
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -14,35 +15,31 @@ namespace PyxisJolyne2
 {
     public partial class FrmLogin : Form
     {
+        
         public FrmLogin()
         {
             InitializeComponent();
 
-            this.SetStyle(ControlStyles.UserPaint |
-                          ControlStyles.AllPaintingInWmPaint |
-                          ControlStyles.OptimizedDoubleBuffer |
-                          ControlStyles.ResizeRedraw, true);
+            btnEntrar.MouseEnter += (s, e) =>
+            {
+                btnEntrar.BackColor = Color.FromArgb(0, 150, 200);
+            };
 
-            this.UpdateStyles();
+            btnEntrar.MouseLeave += (s, e) =>
+            {
+                btnEntrar.BackColor = Color.FromArgb(0, 191, 255);
+            };
 
+            this.AcceptButton = btnEntrar;
+
+            
         }
 
         protected override void OnPaint(PaintEventArgs e)
         {
             base.OnPaint(e);
 
-            e.Graphics.SmoothingMode = System.Drawing.Drawing2D.SmoothingMode.HighQuality;
-
-            using (LinearGradientBrush brush = new LinearGradientBrush(
-                this.ClientRectangle,
-                Color.FromArgb(25, 24, 24),
-                Color.FromArgb(2, 17, 64),
-                LinearGradientMode.Vertical))
-            {
-                e.Graphics.FillRectangle(brush, this.ClientRectangle);
-            }
-
-            //panel1.BackColor = Color.FromArgb(45, 62, 84); // estilo dark
+            ClsVisual.Desenhar(e.Graphics, this.ClientRectangle);
         }
 
         private void FrmLogin_Load(object sender, EventArgs e)
@@ -89,25 +86,40 @@ namespace PyxisJolyne2
 
         private void txtEmail_Enter(object sender, EventArgs e)
         {
-            if(txtEmail.Text == "seu@gmail.com")
-            {
-                txtEmail.Clear();
-                txtEmail.ForeColor = Color.White;
-            }
+            
         }
 
         private void txtEmail_Leave(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(txtEmail.Text))
-            { 
-                txtEmail.Text = "seu@gmail.com";
-                txtEmail.ForeColor = Color.FromArgb(107, 114, 128);            
+            
+        }
+
+        private void txtSenha_Enter(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void txtSenha_Leave(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void txtEmail_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                txtSenha.Focus();
+                e.SuppressKeyPress = true;
             }
         }
 
-        private void txtEmail_TextChanged(object sender, EventArgs e)
+        private void txtSenha_KeyDown(object sender, KeyEventArgs e)
         {
-
+            if (e.KeyCode == Keys.Enter)
+            {
+                btnEntrar.Focus();
+                e.SuppressKeyPress = true;
+            }
         }
     }
 }

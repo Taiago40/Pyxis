@@ -434,7 +434,7 @@
             this.txtBusca.Name = "txtBusca";
             this.txtBusca.Size = new System.Drawing.Size(831, 35);
             this.txtBusca.TabIndex = 1;
-            this.txtBusca.Text = "Busca por id, nome, localização...";
+            this.txtBusca.Text = "Busca por id ou nome";
             this.txtBusca.TextChanged += new System.EventHandler(this.txtBusca_TextChanged);
             this.txtBusca.Enter += new System.EventHandler(this.txtBusca_Enter);
             this.txtBusca.Leave += new System.EventHandler(this.txtBusca_Leave);

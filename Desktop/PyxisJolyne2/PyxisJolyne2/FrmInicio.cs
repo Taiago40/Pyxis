@@ -134,7 +134,7 @@ namespace PyxisJolyne2
 
         private void txtBusca_Enter(object sender, EventArgs e)
         {
-            if (txtBusca.Text == "Busca por id, nome, localização...")
+            if (txtBusca.Text == "Busca por id ou nome")
             {
                 txtBusca.Clear();
                 txtBusca.ForeColor = Color.White;
@@ -145,7 +145,7 @@ namespace PyxisJolyne2
         {
             if (string.IsNullOrWhiteSpace(txtBusca.Text))
             {
-                txtBusca.Text = "Busca por id, nome, localização...";
+                txtBusca.Text = "Busca por id ou nome";
                 txtBusca.ForeColor = Color.FromArgb(107, 114, 128);
             }
         }
@@ -162,7 +162,7 @@ namespace PyxisJolyne2
 
             string busca = txtBusca.Text.Trim();
 
-            if (busca == "Busca por id, nome, localização...")
+            if (busca == "Busca por id ou nome")
                 busca = "";
 
             if (busca == "")

@@ -43,6 +43,17 @@ namespace PyxisJolyne2
             tabelaPedidos = dt;
             dgvPedidos.DataSource = dt;
 
+            lblTotal.Text = dt.Rows.Count.ToString();
+
+            lblPendente.Text = dt.AsEnumerable()
+                .Count(p => p["Status"].ToString() == "Pendente")
+                .ToString();
+
+            lblEntregue.Text = dt.AsEnumerable()
+                .Count(p => p["Status"].ToString() == "Concluído")
+                .ToString();
+
+
             dgvPedidos.ClearSelection();
             dgvPedidos.CurrentCell = null;
         }

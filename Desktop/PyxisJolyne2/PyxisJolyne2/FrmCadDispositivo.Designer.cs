@@ -31,7 +31,11 @@
             this.label1 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.panel4 = new System.Windows.Forms.Panel();
+            this.txtDet = new System.Windows.Forms.TextBox();
+            this.panel3 = new System.Windows.Forms.Panel();
             this.txtNomeDisp = new System.Windows.Forms.TextBox();
+            this.panel2 = new System.Windows.Forms.Panel();
             this.txtId = new System.Windows.Forms.TextBox();
             this.label7 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
@@ -39,15 +43,11 @@
             this.label4 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.btnCad = new System.Windows.Forms.Button();
-            this.panel2 = new System.Windows.Forms.Panel();
-            this.panel3 = new System.Windows.Forms.Panel();
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.txtDet = new System.Windows.Forms.TextBox();
             this.panel1.SuspendLayout();
             this.groupBox1.SuspendLayout();
-            this.panel2.SuspendLayout();
-            this.panel3.SuspendLayout();
             this.panel4.SuspendLayout();
+            this.panel3.SuspendLayout();
+            this.panel2.SuspendLayout();
             this.SuspendLayout();
             // 
             // label1
@@ -96,6 +96,43 @@
             this.groupBox1.TabIndex = 5;
             this.groupBox1.TabStop = false;
             // 
+            // panel4
+            // 
+            this.panel4.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
+            this.panel4.Controls.Add(this.txtDet);
+            this.panel4.Location = new System.Drawing.Point(33, 320);
+            this.panel4.Name = "panel4";
+            this.panel4.Size = new System.Drawing.Size(1042, 74);
+            this.panel4.TabIndex = 19;
+            // 
+            // txtDet
+            // 
+            this.txtDet.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
+            this.txtDet.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.txtDet.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtDet.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.txtDet.Location = new System.Drawing.Point(9, 6);
+            this.txtDet.Multiline = true;
+            this.txtDet.Name = "txtDet";
+            this.txtDet.Size = new System.Drawing.Size(1030, 61);
+            this.txtDet.TabIndex = 3;
+            this.txtDet.Text = "Adicione informações adicionais sobre o dispositivo..";
+            this.txtDet.Enter += new System.EventHandler(this.txtDet_Enter);
+            this.txtDet.Leave += new System.EventHandler(this.txtDet_Leave);
+            // 
+            // panel3
+            // 
+            this.panel3.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.panel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
+            this.panel3.Controls.Add(this.txtNomeDisp);
+            this.panel3.Location = new System.Drawing.Point(33, 235);
+            this.panel3.Name = "panel3";
+            this.panel3.Size = new System.Drawing.Size(1041, 37);
+            this.panel3.TabIndex = 18;
+            // 
             // txtNomeDisp
             // 
             this.txtNomeDisp.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
@@ -115,6 +152,15 @@
             this.txtNomeDisp.Enter += new System.EventHandler(this.txtNomeDisp_Enter);
             this.txtNomeDisp.Leave += new System.EventHandler(this.txtNomeDisp_Leave);
             // 
+            // panel2
+            // 
+            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
+            this.panel2.Controls.Add(this.txtId);
+            this.panel2.Location = new System.Drawing.Point(32, 153);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(453, 37);
+            this.panel2.TabIndex = 17;
+            // 
             // txtId
             // 
             this.txtId.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
@@ -123,13 +169,14 @@
             this.txtId.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtId.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtId.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
-            this.txtId.Location = new System.Drawing.Point(9, 6);
+            this.txtId.Location = new System.Drawing.Point(9, 4);
             this.txtId.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtId.Multiline = true;
             this.txtId.Name = "txtId";
-            this.txtId.Size = new System.Drawing.Size(441, 25);
+            this.txtId.Size = new System.Drawing.Size(441, 29);
             this.txtId.TabIndex = 15;
-            this.txtId.Text = "Ex: 1000";
+            this.txtId.Text = "Digite id do cliente";
+            this.txtId.TextChanged += new System.EventHandler(this.txtId_TextChanged);
             this.txtId.Enter += new System.EventHandler(this.txtId_Enter);
             this.txtId.Leave += new System.EventHandler(this.txtId_Leave);
             // 
@@ -206,52 +253,6 @@
             this.btnCad.Click += new System.EventHandler(this.btnCad_Click_1);
             this.btnCad.Paint += new System.Windows.Forms.PaintEventHandler(this.btnCad_Paint);
             // 
-            // panel2
-            // 
-            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
-            this.panel2.Controls.Add(this.txtId);
-            this.panel2.Location = new System.Drawing.Point(32, 153);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(453, 37);
-            this.panel2.TabIndex = 17;
-            // 
-            // panel3
-            // 
-            this.panel3.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.panel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
-            this.panel3.Controls.Add(this.txtNomeDisp);
-            this.panel3.Location = new System.Drawing.Point(33, 235);
-            this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(1041, 37);
-            this.panel3.TabIndex = 18;
-            // 
-            // panel4
-            // 
-            this.panel4.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
-            this.panel4.Controls.Add(this.txtDet);
-            this.panel4.Location = new System.Drawing.Point(33, 320);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(1042, 74);
-            this.panel4.TabIndex = 19;
-            // 
-            // txtDet
-            // 
-            this.txtDet.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
-            this.txtDet.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.txtDet.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDet.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
-            this.txtDet.Location = new System.Drawing.Point(9, 6);
-            this.txtDet.Multiline = true;
-            this.txtDet.Name = "txtDet";
-            this.txtDet.Size = new System.Drawing.Size(1030, 61);
-            this.txtDet.TabIndex = 3;
-            this.txtDet.Text = "Adicione informações adicionais..";
-            this.txtDet.Enter += new System.EventHandler(this.txtDet_Enter);
-            this.txtDet.Leave += new System.EventHandler(this.txtDet_Leave);
-            // 
             // FrmCadDispositivo
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -268,12 +269,12 @@
             this.panel1.ResumeLayout(false);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
-            this.panel2.ResumeLayout(false);
-            this.panel2.PerformLayout();
-            this.panel3.ResumeLayout(false);
-            this.panel3.PerformLayout();
             this.panel4.ResumeLayout(false);
             this.panel4.PerformLayout();
+            this.panel3.ResumeLayout(false);
+            this.panel3.PerformLayout();
+            this.panel2.ResumeLayout(false);
+            this.panel2.PerformLayout();
             this.ResumeLayout(false);
 
         }

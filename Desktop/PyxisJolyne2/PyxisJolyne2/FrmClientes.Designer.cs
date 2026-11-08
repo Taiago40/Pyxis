@@ -43,10 +43,10 @@
             this.pnlListDispositivos = new System.Windows.Forms.Panel();
             this.pnlTabela = new System.Windows.Forms.Panel();
             this.dgvClientes = new System.Windows.Forms.DataGridView();
-            this.label6 = new System.Windows.Forms.Label();
             this.pnlBusca = new System.Windows.Forms.Panel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.txtBusca = new System.Windows.Forms.TextBox();
+            this.label6 = new System.Windows.Forms.Label();
             this.panel2.SuspendLayout();
             this.panel1.SuspendLayout();
             this.tableLayoutPanel1.SuspendLayout();
@@ -93,9 +93,9 @@
             this.lblAtivos.Location = new System.Drawing.Point(21, 46);
             this.lblAtivos.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
             this.lblAtivos.Name = "lblAtivos";
-            this.lblAtivos.Size = new System.Drawing.Size(63, 69);
-            this.lblAtivos.TabIndex = 2;
-            this.lblAtivos.Text = "0";
+            this.lblAtivos.Size = new System.Drawing.Size(96, 69);
+            this.lblAtivos.TabIndex = 0;
+            this.lblAtivos.Text = "10";
             // 
             // label3
             // 
@@ -128,9 +128,9 @@
             this.lblTotal.Location = new System.Drawing.Point(15, 46);
             this.lblTotal.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
             this.lblTotal.Name = "lblTotal";
-            this.lblTotal.Size = new System.Drawing.Size(63, 69);
-            this.lblTotal.TabIndex = 2;
-            this.lblTotal.Text = "0";
+            this.lblTotal.Size = new System.Drawing.Size(96, 69);
+            this.lblTotal.TabIndex = 0;
+            this.lblTotal.Text = "10";
             // 
             // label2
             // 
@@ -236,18 +236,6 @@
             this.dgvClientes.Size = new System.Drawing.Size(1021, 360);
             this.dgvClientes.TabIndex = 1;
             // 
-            // label6
-            // 
-            this.label6.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.ForeColor = System.Drawing.Color.White;
-            this.label6.Location = new System.Drawing.Point(40, 15);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(1021, 53);
-            this.label6.TabIndex = 0;
-            this.label6.Text = "Lista de dispositivos";
-            this.label6.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
             // pnlBusca
             // 
             this.pnlBusca.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(13)))), ((int)(((byte)(23)))), ((int)(((byte)(35)))));
@@ -286,6 +274,18 @@
             this.txtBusca.TextChanged += new System.EventHandler(this.txtBusca_TextChanged);
             this.txtBusca.Enter += new System.EventHandler(this.txtBusca_Enter);
             this.txtBusca.Leave += new System.EventHandler(this.txtBusca_Leave);
+            // 
+            // label6
+            // 
+            this.label6.Dock = System.Windows.Forms.DockStyle.Top;
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.White;
+            this.label6.Location = new System.Drawing.Point(40, 15);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(1021, 53);
+            this.label6.TabIndex = 0;
+            this.label6.Text = "Lista de dispositivos";
+            this.label6.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // FrmClientes
             // 

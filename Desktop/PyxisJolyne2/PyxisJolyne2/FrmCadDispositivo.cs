@@ -25,7 +25,7 @@ namespace PyxisJolyne2
 
         private void txtId_Enter(object sender, EventArgs e)
         {
-            if (txtId.Text == "Ex: 1000")
+            if (txtId.Text == "Digite id do cliente")
             {
                 txtId.Clear();
                 txtId.ForeColor = Color.White;
@@ -36,7 +36,7 @@ namespace PyxisJolyne2
         private void txtId_Leave(object sender, EventArgs e)
         {            
             if(string.IsNullOrWhiteSpace(txtId.Text)){
-                txtId.Text = "Ex: 1000";
+                txtId.Text = "Digite id do cliente";
                 txtId.ForeColor = Color.FromArgb(107, 114, 128);
             }
         }
@@ -111,6 +111,11 @@ namespace PyxisJolyne2
         }
 
         private void txtDet_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtId_TextChanged(object sender, EventArgs e)
         {
 
         }

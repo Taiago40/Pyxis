@@ -218,6 +218,7 @@
             this.txtSenha.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtSenha.Multiline = true;
             this.txtSenha.Name = "txtSenha";
+            this.txtSenha.PasswordChar = '*';
             this.txtSenha.Size = new System.Drawing.Size(326, 30);
             this.txtSenha.TabIndex = 7;
             this.txtSenha.Tag = "";
@@ -367,7 +368,7 @@
             this.Controls.Add(this.label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "FrmEditarPerfil";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "FrmEditarPerfil";
             this.Load += new System.EventHandler(this.FrmEditarPerfil_Load);
             this.panel1.ResumeLayout(false);

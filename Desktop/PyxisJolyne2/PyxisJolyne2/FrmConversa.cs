@@ -91,7 +91,7 @@ namespace PyxisJolyne2
                         if (mensagem.tipoRemetente == "Cliente")
                         {
                             lblMensagem.BackColor =
-                                ColorTranslator.FromHtml("#263449");
+                                ColorTranslator.FromHtml("#2a384d");
 
                             lblMensagem.ForeColor = Color.White;
                             lblMensagem.TextAlign = ContentAlignment.MiddleLeft;
@@ -101,7 +101,7 @@ namespace PyxisJolyne2
                         else
                         {
                             lblMensagem.BackColor =
-                                ColorTranslator.FromHtml("#1E4EBA");
+                                ColorTranslator.FromHtml("#075985");
 
                             lblMensagem.ForeColor = Color.White;
                             lblMensagem.TextAlign = ContentAlignment.MiddleLeft;
@@ -218,6 +218,24 @@ namespace PyxisJolyne2
         private async void timer1_Tick(object sender, EventArgs e)
         {
             await CarregarMensagens();
+        }
+
+        private void txtMensagem_Enter(object sender, EventArgs e)
+        {
+            if (txtMensagem.Text == "Digite sua mensagem...")
+            {
+                txtMensagem.Clear();
+                txtMensagem.ForeColor = Color.White;
+            }
+        }
+
+        private void txtMensagem_Leave(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtMensagem.Text))
+            {
+                txtMensagem.Text = "Digite sua mensagem...";
+                txtMensagem.ForeColor = Color.FromArgb(107, 114, 128);
+            }
         }
     }
 }

@@ -87,7 +87,15 @@ namespace PyxisJolyne2
         private void btnCadDispositivo_Click(object sender, EventArgs e)
         {
             ActiveButton(btnCadDispositivo);
-            FormShow(new FrmCadDispositivo());
+
+            FrmCadDispositivo frm = new FrmCadDispositivo();
+
+            frm.DispositivoCadastrado += () =>
+            {
+                ListarDispositivos();
+            };
+
+            FormShow(frm);
         }
 
         private void btnPedidos_Click(object sender, EventArgs e)

@@ -260,6 +260,7 @@
             this.txtSenha.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtSenha.Multiline = true;
             this.txtSenha.Name = "txtSenha";
+            this.txtSenha.PasswordChar = '*';
             this.txtSenha.Size = new System.Drawing.Size(326, 30);
             this.txtSenha.TabIndex = 7;
             this.txtSenha.Tag = "";

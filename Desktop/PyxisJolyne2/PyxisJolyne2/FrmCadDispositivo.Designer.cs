@@ -118,7 +118,7 @@
             this.txtDet.Name = "txtDet";
             this.txtDet.Size = new System.Drawing.Size(1030, 61);
             this.txtDet.TabIndex = 3;
-            this.txtDet.Text = "Adicione informações adicionais sobre o dispositivo..";
+            this.txtDet.Text = "Adicione informações adicionais sobre o dispositivo...";
             this.txtDet.Enter += new System.EventHandler(this.txtDet_Enter);
             this.txtDet.Leave += new System.EventHandler(this.txtDet_Leave);
             // 
@@ -250,7 +250,7 @@
             this.btnCad.TabIndex = 1;
             this.btnCad.Text = "Salvar informações";
             this.btnCad.UseVisualStyleBackColor = false;
-            this.btnCad.Click += new System.EventHandler(this.btnCad_Click_1);
+            this.btnCad.Click += new System.EventHandler(this.btnCad_Click);
             this.btnCad.Paint += new System.Windows.Forms.PaintEventHandler(this.btnCad_Paint);
             // 
             // FrmCadDispositivo

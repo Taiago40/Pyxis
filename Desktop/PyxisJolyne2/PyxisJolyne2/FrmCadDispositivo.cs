@@ -13,6 +13,7 @@ namespace PyxisJolyne2
 {
     public partial class FrmCadDispositivo : Form
     {
+        public event Action DispositivoCadastrado;
         public FrmCadDispositivo()
         {
             InitializeComponent();
@@ -97,12 +98,14 @@ namespace PyxisJolyne2
             conexao.manutencaoDB_Parametros(cmd);
 
 
+            MessageBox.Show(
+                "Dispositivo cadastrado com sucesso!",
+                "Cadastro concluído",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information
+            );
 
-        }
-
-        private void btnCad_Click_1(object sender, EventArgs e)
-        {
-
+            DispositivoCadastrado?.Invoke();
         }
 
         private void btnCad_Paint(object sender, PaintEventArgs e)

@@ -40,7 +40,10 @@ namespace PyxisJolyne2
         {
             using (FrmAdicionarFunc formulario = new FrmAdicionarFunc())
             {
-                formulario.ShowDialog();
+                if (formulario.ShowDialog() == DialogResult.OK)
+                {
+                    ListarFuncionario();
+                }
             }
         }
 

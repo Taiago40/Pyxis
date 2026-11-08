@@ -340,7 +340,7 @@
             this.label1.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
             this.label1.Size = new System.Drawing.Size(947, 59);
             this.label1.TabIndex = 34;
-            this.label1.Text = "Adicionar novo funcionário";
+            this.label1.Text = "Editar Perfil";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // FrmEditarPerfil

@@ -28,35 +28,36 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FrmPerfil));
             this.lblUsuFunc = new System.Windows.Forms.Label();
             this.pnlUsuario = new System.Windows.Forms.Panel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.label2 = new System.Windows.Forms.Label();
             this.pnlInfo = new System.Windows.Forms.Panel();
-            this.lblEmailFunc = new System.Windows.Forms.Label();
-            this.lblTelFunc = new System.Windows.Forms.Label();
-            this.lblNomeFunc = new System.Windows.Forms.Label();
-            this.lblDtFunc = new System.Windows.Forms.Label();
-            this.lblCepFunc = new System.Windows.Forms.Label();
-            this.lblFuncID = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.label7 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
             this.flpInfo = new System.Windows.Forms.FlowLayoutPanel();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.panel2 = new System.Windows.Forms.Panel();
-            this.panel3 = new System.Windows.Forms.Panel();
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.panel5 = new System.Windows.Forms.Panel();
-            this.panel6 = new System.Windows.Forms.Panel();
             this.panel7 = new System.Windows.Forms.Panel();
+            this.lblFuncID = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.panel2 = new System.Windows.Forms.Panel();
             this.panel8 = new System.Windows.Forms.Panel();
+            this.lblNomeFunc = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.panel3 = new System.Windows.Forms.Panel();
             this.panel9 = new System.Windows.Forms.Panel();
+            this.lblDtFunc = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.panel4 = new System.Windows.Forms.Panel();
             this.panel10 = new System.Windows.Forms.Panel();
+            this.lblCepFunc = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
+            this.panel5 = new System.Windows.Forms.Panel();
             this.panel11 = new System.Windows.Forms.Panel();
+            this.lblTelFunc = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.panel6 = new System.Windows.Forms.Panel();
+            this.lblEmailFunc = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
             this.btnEditar = new System.Windows.Forms.Button();
             this.pnlUsuario.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -89,7 +90,7 @@
             this.pnlUsuario.Controls.Add(this.lblUsuFunc);
             this.pnlUsuario.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlUsuario.Location = new System.Drawing.Point(27, 0);
-            this.pnlUsuario.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnlUsuario.Margin = new System.Windows.Forms.Padding(4);
             this.pnlUsuario.Name = "pnlUsuario";
             this.pnlUsuario.Size = new System.Drawing.Size(1151, 176);
             this.pnlUsuario.TabIndex = 21;
@@ -97,10 +98,12 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Location = new System.Drawing.Point(511, 20);
-            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
+            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.pictureBox1.Location = new System.Drawing.Point(509, 0);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(128, 102);
+            this.pictureBox1.Size = new System.Drawing.Size(128, 128);
             this.pictureBox1.TabIndex = 21;
             this.pictureBox1.TabStop = false;
             // 
@@ -123,157 +126,12 @@
             this.pnlInfo.Controls.Add(this.flpInfo);
             this.pnlInfo.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlInfo.Location = new System.Drawing.Point(27, 236);
-            this.pnlInfo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnlInfo.Margin = new System.Windows.Forms.Padding(4);
             this.pnlInfo.Name = "pnlInfo";
             this.pnlInfo.Padding = new System.Windows.Forms.Padding(5);
             this.pnlInfo.Size = new System.Drawing.Size(1151, 570);
             this.pnlInfo.TabIndex = 23;
             this.pnlInfo.SizeChanged += new System.EventHandler(this.pnlInfo_SizeChanged);
-            // 
-            // lblEmailFunc
-            // 
-            this.lblEmailFunc.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblEmailFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblEmailFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.lblEmailFunc.Location = new System.Drawing.Point(0, 38);
-            this.lblEmailFunc.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblEmailFunc.Name = "lblEmailFunc";
-            this.lblEmailFunc.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
-            this.lblEmailFunc.Size = new System.Drawing.Size(1044, 31);
-            this.lblEmailFunc.TabIndex = 12;
-            // 
-            // lblTelFunc
-            // 
-            this.lblTelFunc.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblTelFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTelFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.lblTelFunc.Location = new System.Drawing.Point(0, 38);
-            this.lblTelFunc.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblTelFunc.Name = "lblTelFunc";
-            this.lblTelFunc.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
-            this.lblTelFunc.Size = new System.Drawing.Size(1044, 31);
-            this.lblTelFunc.TabIndex = 11;
-            // 
-            // lblNomeFunc
-            // 
-            this.lblNomeFunc.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblNomeFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNomeFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.lblNomeFunc.Location = new System.Drawing.Point(0, 38);
-            this.lblNomeFunc.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblNomeFunc.Name = "lblNomeFunc";
-            this.lblNomeFunc.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
-            this.lblNomeFunc.Size = new System.Drawing.Size(1044, 31);
-            this.lblNomeFunc.TabIndex = 10;
-            // 
-            // lblDtFunc
-            // 
-            this.lblDtFunc.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblDtFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblDtFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.lblDtFunc.Location = new System.Drawing.Point(0, 38);
-            this.lblDtFunc.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblDtFunc.Name = "lblDtFunc";
-            this.lblDtFunc.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
-            this.lblDtFunc.Size = new System.Drawing.Size(1044, 31);
-            this.lblDtFunc.TabIndex = 9;
-            // 
-            // lblCepFunc
-            // 
-            this.lblCepFunc.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblCepFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCepFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.lblCepFunc.Location = new System.Drawing.Point(0, 38);
-            this.lblCepFunc.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblCepFunc.Name = "lblCepFunc";
-            this.lblCepFunc.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
-            this.lblCepFunc.Size = new System.Drawing.Size(1044, 25);
-            this.lblCepFunc.TabIndex = 8;
-            // 
-            // lblFuncID
-            // 
-            this.lblFuncID.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblFuncID.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFuncID.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.lblFuncID.Location = new System.Drawing.Point(0, 38);
-            this.lblFuncID.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblFuncID.Name = "lblFuncID";
-            this.lblFuncID.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
-            this.lblFuncID.Size = new System.Drawing.Size(1044, 25);
-            this.lblFuncID.TabIndex = 6;
-            // 
-            // label8
-            // 
-            this.label8.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            this.label8.Location = new System.Drawing.Point(0, 0);
-            this.label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(1044, 38);
-            this.label8.TabIndex = 5;
-            this.label8.Text = "CEP";
-            // 
-            // label7
-            // 
-            this.label7.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            this.label7.Location = new System.Drawing.Point(0, 0);
-            this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(1044, 38);
-            this.label7.TabIndex = 4;
-            this.label7.Text = "Telefone";
-            // 
-            // label6
-            // 
-            this.label6.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            this.label6.Location = new System.Drawing.Point(0, 0);
-            this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(1044, 38);
-            this.label6.TabIndex = 3;
-            this.label6.Text = "ID";
-            // 
-            // label5
-            // 
-            this.label5.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            this.label5.Location = new System.Drawing.Point(0, 0);
-            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(1044, 38);
-            this.label5.TabIndex = 2;
-            this.label5.Text = "Email";
-            this.label5.Click += new System.EventHandler(this.label5_Click);
-            // 
-            // label4
-            // 
-            this.label4.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            this.label4.Location = new System.Drawing.Point(0, 0);
-            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(1044, 38);
-            this.label4.TabIndex = 1;
-            this.label4.Text = "Data de Nascimento";
-            // 
-            // label3
-            // 
-            this.label3.Dock = System.Windows.Forms.DockStyle.Top;
-            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
-            this.label3.Location = new System.Drawing.Point(0, 0);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(1044, 38);
-            this.label3.TabIndex = 0;
-            this.label3.Text = "Nome";
             // 
             // flpInfo
             // 
@@ -305,6 +163,39 @@
             this.panel1.TabIndex = 0;
             this.panel1.Paint += new System.Windows.Forms.PaintEventHandler(this.panel1_Paint);
             // 
+            // panel7
+            // 
+            this.panel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(68)))), ((int)(((byte)(84)))));
+            this.panel7.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.panel7.Location = new System.Drawing.Point(0, 81);
+            this.panel7.Name = "panel7";
+            this.panel7.Size = new System.Drawing.Size(1044, 1);
+            this.panel7.TabIndex = 7;
+            // 
+            // lblFuncID
+            // 
+            this.lblFuncID.Dock = System.Windows.Forms.DockStyle.Top;
+            this.lblFuncID.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblFuncID.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.lblFuncID.Location = new System.Drawing.Point(0, 38);
+            this.lblFuncID.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblFuncID.Name = "lblFuncID";
+            this.lblFuncID.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.lblFuncID.Size = new System.Drawing.Size(1044, 25);
+            this.lblFuncID.TabIndex = 6;
+            // 
+            // label6
+            // 
+            this.label6.Dock = System.Windows.Forms.DockStyle.Top;
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
+            this.label6.Location = new System.Drawing.Point(0, 0);
+            this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(1044, 38);
+            this.label6.TabIndex = 3;
+            this.label6.Text = "ID";
+            // 
             // panel2
             // 
             this.panel2.Controls.Add(this.panel8);
@@ -315,6 +206,39 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(1044, 82);
             this.panel2.TabIndex = 1;
+            // 
+            // panel8
+            // 
+            this.panel8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(68)))), ((int)(((byte)(84)))));
+            this.panel8.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.panel8.Location = new System.Drawing.Point(0, 81);
+            this.panel8.Name = "panel8";
+            this.panel8.Size = new System.Drawing.Size(1044, 1);
+            this.panel8.TabIndex = 11;
+            // 
+            // lblNomeFunc
+            // 
+            this.lblNomeFunc.Dock = System.Windows.Forms.DockStyle.Top;
+            this.lblNomeFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNomeFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.lblNomeFunc.Location = new System.Drawing.Point(0, 38);
+            this.lblNomeFunc.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblNomeFunc.Name = "lblNomeFunc";
+            this.lblNomeFunc.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.lblNomeFunc.Size = new System.Drawing.Size(1044, 31);
+            this.lblNomeFunc.TabIndex = 10;
+            // 
+            // label3
+            // 
+            this.label3.Dock = System.Windows.Forms.DockStyle.Top;
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
+            this.label3.Location = new System.Drawing.Point(0, 0);
+            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(1044, 38);
+            this.label3.TabIndex = 0;
+            this.label3.Text = "Nome";
             // 
             // panel3
             // 
@@ -327,6 +251,39 @@
             this.panel3.Size = new System.Drawing.Size(1044, 82);
             this.panel3.TabIndex = 2;
             // 
+            // panel9
+            // 
+            this.panel9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(68)))), ((int)(((byte)(84)))));
+            this.panel9.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.panel9.Location = new System.Drawing.Point(0, 81);
+            this.panel9.Name = "panel9";
+            this.panel9.Size = new System.Drawing.Size(1044, 1);
+            this.panel9.TabIndex = 10;
+            // 
+            // lblDtFunc
+            // 
+            this.lblDtFunc.Dock = System.Windows.Forms.DockStyle.Top;
+            this.lblDtFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDtFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.lblDtFunc.Location = new System.Drawing.Point(0, 38);
+            this.lblDtFunc.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblDtFunc.Name = "lblDtFunc";
+            this.lblDtFunc.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.lblDtFunc.Size = new System.Drawing.Size(1044, 31);
+            this.lblDtFunc.TabIndex = 9;
+            // 
+            // label4
+            // 
+            this.label4.Dock = System.Windows.Forms.DockStyle.Top;
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
+            this.label4.Location = new System.Drawing.Point(0, 0);
+            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(1044, 38);
+            this.label4.TabIndex = 1;
+            this.label4.Text = "Data de Nascimento";
+            // 
             // panel4
             // 
             this.panel4.Controls.Add(this.panel10);
@@ -337,6 +294,39 @@
             this.panel4.Name = "panel4";
             this.panel4.Size = new System.Drawing.Size(1044, 82);
             this.panel4.TabIndex = 3;
+            // 
+            // panel10
+            // 
+            this.panel10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(68)))), ((int)(((byte)(84)))));
+            this.panel10.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.panel10.Location = new System.Drawing.Point(0, 81);
+            this.panel10.Name = "panel10";
+            this.panel10.Size = new System.Drawing.Size(1044, 1);
+            this.panel10.TabIndex = 9;
+            // 
+            // lblCepFunc
+            // 
+            this.lblCepFunc.Dock = System.Windows.Forms.DockStyle.Top;
+            this.lblCepFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCepFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.lblCepFunc.Location = new System.Drawing.Point(0, 38);
+            this.lblCepFunc.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblCepFunc.Name = "lblCepFunc";
+            this.lblCepFunc.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.lblCepFunc.Size = new System.Drawing.Size(1044, 25);
+            this.lblCepFunc.TabIndex = 8;
+            // 
+            // label8
+            // 
+            this.label8.Dock = System.Windows.Forms.DockStyle.Top;
+            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
+            this.label8.Location = new System.Drawing.Point(0, 0);
+            this.label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(1044, 38);
+            this.label8.TabIndex = 5;
+            this.label8.Text = "CEP";
             // 
             // panel5
             // 
@@ -349,6 +339,39 @@
             this.panel5.Size = new System.Drawing.Size(1044, 82);
             this.panel5.TabIndex = 4;
             // 
+            // panel11
+            // 
+            this.panel11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(68)))), ((int)(((byte)(84)))));
+            this.panel11.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.panel11.Location = new System.Drawing.Point(0, 81);
+            this.panel11.Name = "panel11";
+            this.panel11.Size = new System.Drawing.Size(1044, 1);
+            this.panel11.TabIndex = 12;
+            // 
+            // lblTelFunc
+            // 
+            this.lblTelFunc.Dock = System.Windows.Forms.DockStyle.Top;
+            this.lblTelFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTelFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.lblTelFunc.Location = new System.Drawing.Point(0, 38);
+            this.lblTelFunc.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblTelFunc.Name = "lblTelFunc";
+            this.lblTelFunc.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.lblTelFunc.Size = new System.Drawing.Size(1044, 31);
+            this.lblTelFunc.TabIndex = 11;
+            // 
+            // label7
+            // 
+            this.label7.Dock = System.Windows.Forms.DockStyle.Top;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
+            this.label7.Location = new System.Drawing.Point(0, 0);
+            this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(1044, 38);
+            this.label7.TabIndex = 4;
+            this.label7.Text = "Telefone";
+            // 
             // panel6
             // 
             this.panel6.Controls.Add(this.lblEmailFunc);
@@ -359,50 +382,30 @@
             this.panel6.Size = new System.Drawing.Size(1044, 82);
             this.panel6.TabIndex = 5;
             // 
-            // panel7
+            // lblEmailFunc
             // 
-            this.panel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(68)))), ((int)(((byte)(84)))));
-            this.panel7.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.panel7.Location = new System.Drawing.Point(0, 81);
-            this.panel7.Name = "panel7";
-            this.panel7.Size = new System.Drawing.Size(1044, 1);
-            this.panel7.TabIndex = 7;
+            this.lblEmailFunc.Dock = System.Windows.Forms.DockStyle.Top;
+            this.lblEmailFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblEmailFunc.ForeColor = System.Drawing.Color.WhiteSmoke;
+            this.lblEmailFunc.Location = new System.Drawing.Point(0, 38);
+            this.lblEmailFunc.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblEmailFunc.Name = "lblEmailFunc";
+            this.lblEmailFunc.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
+            this.lblEmailFunc.Size = new System.Drawing.Size(1044, 31);
+            this.lblEmailFunc.TabIndex = 12;
             // 
-            // panel8
+            // label5
             // 
-            this.panel8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(68)))), ((int)(((byte)(84)))));
-            this.panel8.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.panel8.Location = new System.Drawing.Point(0, 81);
-            this.panel8.Name = "panel8";
-            this.panel8.Size = new System.Drawing.Size(1044, 1);
-            this.panel8.TabIndex = 11;
-            // 
-            // panel9
-            // 
-            this.panel9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(68)))), ((int)(((byte)(84)))));
-            this.panel9.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.panel9.Location = new System.Drawing.Point(0, 81);
-            this.panel9.Name = "panel9";
-            this.panel9.Size = new System.Drawing.Size(1044, 1);
-            this.panel9.TabIndex = 10;
-            // 
-            // panel10
-            // 
-            this.panel10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(68)))), ((int)(((byte)(84)))));
-            this.panel10.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.panel10.Location = new System.Drawing.Point(0, 81);
-            this.panel10.Name = "panel10";
-            this.panel10.Size = new System.Drawing.Size(1044, 1);
-            this.panel10.TabIndex = 9;
-            // 
-            // panel11
-            // 
-            this.panel11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(68)))), ((int)(((byte)(84)))));
-            this.panel11.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.panel11.Location = new System.Drawing.Point(0, 81);
-            this.panel11.Name = "panel11";
-            this.panel11.Size = new System.Drawing.Size(1044, 1);
-            this.panel11.TabIndex = 12;
+            this.label5.Dock = System.Windows.Forms.DockStyle.Top;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(90)))), ((int)(((byte)(103)))), ((int)(((byte)(144)))));
+            this.label5.Location = new System.Drawing.Point(0, 0);
+            this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(1044, 38);
+            this.label5.TabIndex = 2;
+            this.label5.Text = "Email";
+            this.label5.Click += new System.EventHandler(this.label5_Click);
             // 
             // btnEditar
             // 
@@ -430,7 +433,7 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.pnlUsuario);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "FrmPerfil";
             this.Padding = new System.Windows.Forms.Padding(27, 0, 27, 25);
             this.Text = "FrmPerfil";

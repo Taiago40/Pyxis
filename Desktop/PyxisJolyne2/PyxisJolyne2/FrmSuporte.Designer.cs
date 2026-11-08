@@ -73,7 +73,7 @@
             this.flpConversas.Location = new System.Drawing.Point(0, 92);
             this.flpConversas.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.flpConversas.Name = "flpConversas";
-            this.flpConversas.Padding = new System.Windows.Forms.Padding(51, 20, 51, 20);
+            this.flpConversas.Padding = new System.Windows.Forms.Padding(5);
             this.flpConversas.Size = new System.Drawing.Size(1205, 746);
             this.flpConversas.TabIndex = 1;
             this.flpConversas.WrapContents = false;
@@ -84,7 +84,7 @@
             // 
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.Snow;
-            this.label2.Location = new System.Drawing.Point(54, 20);
+            this.label2.Location = new System.Drawing.Point(8, 5);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(1041, 54);
             this.label2.TabIndex = 2;
@@ -96,7 +96,7 @@
             this.pnlConversa.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.pnlConversa.Controls.Add(this.lblUltMsg);
             this.pnlConversa.Controls.Add(this.lblNomeCliente);
-            this.pnlConversa.Location = new System.Drawing.Point(56, 84);
+            this.pnlConversa.Location = new System.Drawing.Point(10, 69);
             this.pnlConversa.Margin = new System.Windows.Forms.Padding(5, 10, 5, 10);
             this.pnlConversa.Name = "pnlConversa";
             this.pnlConversa.Padding = new System.Windows.Forms.Padding(11, 10, 11, 10);
@@ -114,6 +114,7 @@
             this.lblUltMsg.TabIndex = 4;
             this.lblUltMsg.Text = "descrição";
             this.lblUltMsg.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblUltMsg.Click += new System.EventHandler(this.lblUltMsg_Click);
             // 
             // lblNomeCliente
             // 
@@ -132,7 +133,7 @@
             this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.panel1.Controls.Add(this.label3);
             this.panel1.Controls.Add(this.label4);
-            this.panel1.Location = new System.Drawing.Point(56, 230);
+            this.panel1.Location = new System.Drawing.Point(10, 215);
             this.panel1.Margin = new System.Windows.Forms.Padding(5, 10, 5, 10);
             this.panel1.Name = "panel1";
             this.panel1.Padding = new System.Windows.Forms.Padding(11, 10, 11, 10);
@@ -166,7 +167,7 @@
             this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(27)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.panel2.Controls.Add(this.label5);
             this.panel2.Controls.Add(this.label6);
-            this.panel2.Location = new System.Drawing.Point(56, 376);
+            this.panel2.Location = new System.Drawing.Point(10, 361);
             this.panel2.Margin = new System.Windows.Forms.Padding(5, 10, 5, 10);
             this.panel2.Name = "panel2";
             this.panel2.Padding = new System.Windows.Forms.Padding(11, 10, 11, 10);

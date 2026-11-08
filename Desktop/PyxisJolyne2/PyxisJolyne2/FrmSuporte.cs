@@ -32,7 +32,7 @@ namespace PyxisJolyne2
             flpConversas.FlowDirection = FlowDirection.TopDown;
             flpConversas.WrapContents = false;
             flpConversas.AutoScroll = true;
-            flpConversas.BackColor = Color.FromArgb(16, 24, 39);
+            flpConversas.BackColor = Color.FromArgb(7, 14, 38);
 
             timerConversas.Interval = 5000;
 
@@ -56,6 +56,9 @@ namespace PyxisJolyne2
                     JsonConvert.DeserializeObject<List<Conversa>>(json)
                     ?? new List<Conversa>();
 
+                conversas = conversas
+                .Where(c => !string.IsNullOrWhiteSpace(c.ultimaMensagem))
+                .ToList();
                 // Evita recriar os cartões se a lista não mudou.
                 string assinatura = string.Join("|",
                     conversas.Select(c =>
@@ -98,8 +101,8 @@ namespace PyxisJolyne2
                 200, flpConversas.ClientSize.Width - 30);
 
             cartao.Height = 88;
-            cartao.Margin = new Padding(5);
-            cartao.Padding = new Padding(12);
+            cartao.Margin = new Padding(7, 5, 7, 5);
+            cartao.Padding = new Padding(14);
             cartao.BackColor = Color.FromArgb(27, 41, 59);
             cartao.Cursor = Cursors.Hand;
             cartao.Tag = conversa.idConversa;
@@ -110,7 +113,7 @@ namespace PyxisJolyne2
                 : conversa.nomeCliente.Trim();
 
             lblInicial.Text = nome.Substring(0, 1).ToUpper();
-            lblInicial.Font = new Font("Segoe UI", 14, FontStyle.Bold);
+            lblInicial.Font = new Font("Segoe UI", 16, FontStyle.Bold);
             lblInicial.ForeColor = Color.White;
             lblInicial.BackColor = Color.FromArgb(7, 89, 133);
             lblInicial.TextAlign = ContentAlignment.MiddleCenter;
@@ -118,20 +121,20 @@ namespace PyxisJolyne2
 
             Label lblNome = new Label();
             lblNome.Text = nome;
-            lblNome.Font = new Font("Segoe UI", 10, FontStyle.Bold);
+            lblNome.Font = new Font("Segoe UI", 12, FontStyle.Bold);
             lblNome.ForeColor = Color.FromArgb(241, 245, 249);
             lblNome.AutoEllipsis = true;
-            lblNome.SetBounds(64, 12, cartao.Width - 85, 24);
+            lblNome.SetBounds(66, 12, cartao.Width - 90, 26);
 
             Label lblMensagem = new Label();
             lblMensagem.Text = string.IsNullOrWhiteSpace(conversa.ultimaMensagem)
                 ? "Nenhuma mensagem ainda"
                 : conversa.ultimaMensagem;
 
-            lblMensagem.Font = new Font("Segoe UI", 9);
+            lblMensagem.Font = new Font("Segoe UI", 10);
             lblMensagem.ForeColor = Color.FromArgb(148, 163, 184);
             lblMensagem.AutoEllipsis = true;
-            lblMensagem.SetBounds(64, 40, cartao.Width - 85, 22);
+            lblMensagem.SetBounds(66, 42, cartao.Width - 90, 22);
 
             cartao.Controls.Add(lblInicial);
             cartao.Controls.Add(lblNome);
@@ -192,7 +195,7 @@ namespace PyxisJolyne2
             foreach (Control controle in flpConversas.Controls)
             {
                 controle.Width = Math.Max(
-                    200, flpConversas.ClientSize.Width - 30);
+                    200, flpConversas.ClientSize.Width - 34);
             }
         }
 
@@ -212,6 +215,10 @@ namespace PyxisJolyne2
 
         }
 
+        private void lblUltMsg_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 
       

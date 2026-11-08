@@ -77,6 +77,12 @@
     <Compile Include="FrmConversa.Designer.cs">
       <DependentUpon>FrmConversa.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmEditarPerfil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmEditarPerfil.Designer.cs">
+      <DependentUpon>FrmEditarPerfil.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmFuncionarios.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -127,6 +133,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FrmConversa.resx">
       <DependentUpon>FrmConversa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmEditarPerfil.resx">
+      <DependentUpon>FrmEditarPerfil.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmFuncionarios.resx">
       <DependentUpon>FrmFuncionarios.cs</DependentUpon>

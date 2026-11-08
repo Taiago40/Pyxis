@@ -28,7 +28,7 @@ namespace PyxisJolyne2
 
         }
 
-        private void FrmPerfil_Load(object sender, EventArgs e)
+        private void CarregarPerfil()
         {
             ClsConexao conexao = new ClsConexao();
 
@@ -41,7 +41,6 @@ namespace PyxisJolyne2
 
             DataTable dt = conexao.exSQLParametros(cmd);
 
-
             if (dt != null && dt.Rows.Count > 0)
             {
                 lblFuncID.Text = dt.Rows[0]["ID"].ToString();
@@ -52,6 +51,11 @@ namespace PyxisJolyne2
                 lblTelFunc.Text = dt.Rows[0]["telefoneFunc"].ToString();
                 lblEmailFunc.Text = dt.Rows[0]["emailFunc"].ToString();
             }
+        }
+
+        private void FrmPerfil_Load(object sender, EventArgs e)
+        {
+            CarregarPerfil();
         }
 
         private void panel1_Paint(object sender, PaintEventArgs e)
@@ -84,6 +88,13 @@ namespace PyxisJolyne2
 
         private void btnEditar_Click(object sender, EventArgs e)
         {
+            using (FrmEditarPerfil formulario = new FrmEditarPerfil())
+            {
+                if (formulario.ShowDialog() == DialogResult.OK)
+                {
+                    CarregarPerfil();
+                }
+            }
 
         }
     }

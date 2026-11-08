@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -20,6 +21,16 @@ namespace PyxisJolyne2
 
         private void FrmPedidos_Load(object sender, EventArgs e)
         {
+            dgvPedidos.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvPedidos.MultiSelect = false;
+
+            dgvPedidos.ColumnHeadersDefaultCellStyle.SelectionBackColor =
+                dgvPedidos.ColumnHeadersDefaultCellStyle.BackColor;
+
+            dgvPedidos.ColumnHeadersDefaultCellStyle.SelectionForeColor =
+                dgvPedidos.ColumnHeadersDefaultCellStyle.ForeColor;
+
+
             ListarPedidos();
         }
 
@@ -31,6 +42,9 @@ namespace PyxisJolyne2
 
             tabelaPedidos = dt;
             dgvPedidos.DataSource = dt;
+
+            dgvPedidos.ClearSelection();
+            dgvPedidos.CurrentCell = null;
         }
 
         private void txtBusca_Enter(object sender, EventArgs e)
@@ -75,6 +89,93 @@ namespace PyxisJolyne2
                 $"Convert([ID do Pedido], 'System.String') LIKE '%{busca}%' ";
 
             dgvPedidos.DataSource = filtro;
+        }
+
+        private void btnSalvar_Click(object sender, EventArgs e)
+        {
+            if (dgvPedidos.CurrentRow == null)
+            {
+                MessageBox.Show("Selecione um pedido!");
+                return;
+            }
+
+            dgvPedidos.EndEdit();
+
+            DataRowView linha = dgvPedidos.CurrentRow.DataBoundItem as DataRowView;
+
+            if (linha == null)
+                return;
+
+            ClsConexao conexao = new ClsConexao();
+            SqlCommand cmd = new SqlCommand();
+
+            cmd.CommandText = "atualizarPedido";
+            cmd.CommandType = CommandType.StoredProcedure;
+
+            cmd.Parameters.AddWithValue("@idPedido", linha["ID do Pedido"]);
+            cmd.Parameters.AddWithValue("@idCliente", linha["ID Cliente"]);
+            cmd.Parameters.AddWithValue("@idFuncionario", linha["ID Funcionário"]);
+            cmd.Parameters.AddWithValue("@descriPedido", linha["Descrição"]);
+            cmd.Parameters.AddWithValue("@dataPedido", Convert.ToDateTime(linha["Data"]));
+            cmd.Parameters.AddWithValue("@statusPedido", linha["Status"]);
+
+            DataTable dt = conexao.exSQLParametros(cmd);
+
+            if (dt != null && dt.Rows.Count > 0)
+            {
+                MessageBox.Show(dt.Rows[0]["Status"].ToString());
+                ListarPedidos();
+            }
+            else
+            {
+                MessageBox.Show("Não foi possível atualizar o pedido.");
+            }
+        }
+
+        private void btnExcluir_Click(object sender, EventArgs e)
+        {
+            if (dgvPedidos.CurrentRow == null)
+            {
+                MessageBox.Show("Selecione um pedido!");
+                return;
+            }
+
+            DataRowView linha = dgvPedidos.CurrentRow.DataBoundItem as DataRowView;
+
+            if (linha == null)
+                return;
+
+            int idPedido = Convert.ToInt32(linha["ID do Pedido"]);
+
+            DialogResult resposta = MessageBox.Show(
+                "Tem certeza que deseja excluir este pedido?",
+                "Excluir pedido",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Warning
+            );
+
+            if (resposta == DialogResult.Yes)
+            {
+                ClsConexao conexao = new ClsConexao();
+                SqlCommand cmd = new SqlCommand();
+
+                cmd.CommandText = "excluirPedido";
+                cmd.CommandType = CommandType.StoredProcedure;
+
+                cmd.Parameters.AddWithValue("@idPedido", idPedido);
+
+                DataTable dt = conexao.exSQLParametros(cmd);
+
+                if (dt != null && dt.Rows.Count > 0)
+                {
+                    MessageBox.Show(dt.Rows[0]["Status"].ToString());
+                    ListarPedidos();
+                }
+                else
+                {
+                    MessageBox.Show("Não foi possível excluir o pedido.");
+                }
+            }
         }
     }
 }

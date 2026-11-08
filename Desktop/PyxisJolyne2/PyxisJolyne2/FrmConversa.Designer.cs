@@ -30,12 +30,12 @@
         {
             this.components = new System.ComponentModel.Container();
             this.pnlTopo = new System.Windows.Forms.Panel();
+            this.lblNomeCliente = new System.Windows.Forms.Label();
             this.flpMensagens = new System.Windows.Forms.FlowLayoutPanel();
             this.pnlEnviar = new System.Windows.Forms.Panel();
             this.btnEnviar = new System.Windows.Forms.Button();
             this.txtMensagem = new System.Windows.Forms.TextBox();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
-            this.lblNomeCliente = new System.Windows.Forms.Label();
             this.pnlTopo.SuspendLayout();
             this.pnlEnviar.SuspendLayout();
             this.SuspendLayout();
@@ -50,6 +50,18 @@
             this.pnlTopo.Name = "pnlTopo";
             this.pnlTopo.Size = new System.Drawing.Size(1205, 76);
             this.pnlTopo.TabIndex = 0;
+            // 
+            // lblNomeCliente
+            // 
+            this.lblNomeCliente.Dock = System.Windows.Forms.DockStyle.Top;
+            this.lblNomeCliente.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNomeCliente.ForeColor = System.Drawing.Color.White;
+            this.lblNomeCliente.Location = new System.Drawing.Point(0, 0);
+            this.lblNomeCliente.Name = "lblNomeCliente";
+            this.lblNomeCliente.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
+            this.lblNomeCliente.Size = new System.Drawing.Size(1205, 74);
+            this.lblNomeCliente.TabIndex = 0;
+            this.lblNomeCliente.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // flpMensagens
             // 
@@ -97,6 +109,7 @@
             // 
             this.txtMensagem.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtMensagem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(33)))), ((int)(((byte)(47)))));
             this.txtMensagem.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtMensagem.Location = new System.Drawing.Point(29, 34);
             this.txtMensagem.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
@@ -108,18 +121,6 @@
             // 
             this.timer1.Interval = 2000;
             this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
-            // 
-            // lblNomeCliente
-            // 
-            this.lblNomeCliente.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lblNomeCliente.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNomeCliente.ForeColor = System.Drawing.Color.White;
-            this.lblNomeCliente.Location = new System.Drawing.Point(0, 0);
-            this.lblNomeCliente.Name = "lblNomeCliente";
-            this.lblNomeCliente.Padding = new System.Windows.Forms.Padding(20, 0, 0, 0);
-            this.lblNomeCliente.Size = new System.Drawing.Size(1205, 74);
-            this.lblNomeCliente.TabIndex = 0;
-            this.lblNomeCliente.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // FrmConversa
             // 

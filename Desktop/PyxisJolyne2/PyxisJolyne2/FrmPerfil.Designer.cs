@@ -76,9 +76,9 @@
             this.lblUsuFunc.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.lblUsuFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblUsuFunc.ForeColor = System.Drawing.Color.Snow;
-            this.lblUsuFunc.Location = new System.Drawing.Point(0, 129);
+            this.lblUsuFunc.Location = new System.Drawing.Point(0, 133);
             this.lblUsuFunc.Name = "lblUsuFunc";
-            this.lblUsuFunc.Size = new System.Drawing.Size(1151, 47);
+            this.lblUsuFunc.Size = new System.Drawing.Size(1151, 43);
             this.lblUsuFunc.TabIndex = 20;
             this.lblUsuFunc.Text = "Nome do usuário";
             this.lblUsuFunc.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -99,11 +99,13 @@
             // pictureBox1
             // 
             this.pictureBox1.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pictureBox1.BackgroundImage")));
-            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox1.Location = new System.Drawing.Point(509, 0);
+            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pictureBox1.Location = new System.Drawing.Point(0, 0);
             this.pictureBox1.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(128, 128);
+            this.pictureBox1.Size = new System.Drawing.Size(1151, 133);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
             this.pictureBox1.TabIndex = 21;
             this.pictureBox1.TabStop = false;
             // 

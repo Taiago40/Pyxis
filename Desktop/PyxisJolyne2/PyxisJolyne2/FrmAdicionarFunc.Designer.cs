@@ -78,7 +78,7 @@
             this.txtUsuFunc.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(29)))), ((int)(((byte)(38)))));
             this.txtUsuFunc.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtUsuFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtUsuFunc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.txtUsuFunc.ForeColor = System.Drawing.Color.White;
             this.txtUsuFunc.Location = new System.Drawing.Point(17, 2);
             this.txtUsuFunc.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtUsuFunc.Multiline = true;
@@ -92,7 +92,7 @@
             this.txtNomeFunc.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(29)))), ((int)(((byte)(38)))));
             this.txtNomeFunc.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtNomeFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtNomeFunc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.txtNomeFunc.ForeColor = System.Drawing.Color.White;
             this.txtNomeFunc.Location = new System.Drawing.Point(17, 3);
             this.txtNomeFunc.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtNomeFunc.Multiline = true;
@@ -154,7 +154,7 @@
             this.txtTelFunc.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(29)))), ((int)(((byte)(38)))));
             this.txtTelFunc.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtTelFunc.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtTelFunc.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.txtTelFunc.ForeColor = System.Drawing.Color.White;
             this.txtTelFunc.Location = new System.Drawing.Point(16, 2);
             this.txtTelFunc.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtTelFunc.Multiline = true;
@@ -226,7 +226,7 @@
             this.txtCep.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(29)))), ((int)(((byte)(38)))));
             this.txtCep.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtCep.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtCep.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.txtCep.ForeColor = System.Drawing.Color.White;
             this.txtCep.Location = new System.Drawing.Point(16, 2);
             this.txtCep.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtCep.Multiline = true;
@@ -241,7 +241,7 @@
             this.txtEmail.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(29)))), ((int)(((byte)(38)))));
             this.txtEmail.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtEmail.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtEmail.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.txtEmail.ForeColor = System.Drawing.Color.White;
             this.txtEmail.Location = new System.Drawing.Point(16, 2);
             this.txtEmail.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtEmail.Multiline = true;
@@ -255,7 +255,7 @@
             this.txtSenha.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(29)))), ((int)(((byte)(38)))));
             this.txtSenha.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtSenha.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtSenha.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.txtSenha.ForeColor = System.Drawing.Color.White;
             this.txtSenha.Location = new System.Drawing.Point(19, 2);
             this.txtSenha.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtSenha.Multiline = true;
@@ -271,7 +271,7 @@
             this.txtIdCargo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(29)))), ((int)(((byte)(38)))));
             this.txtIdCargo.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.txtIdCargo.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtIdCargo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(107)))), ((int)(((byte)(114)))), ((int)(((byte)(128)))));
+            this.txtIdCargo.ForeColor = System.Drawing.Color.White;
             this.txtIdCargo.Location = new System.Drawing.Point(16, 2);
             this.txtIdCargo.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtIdCargo.Multiline = true;

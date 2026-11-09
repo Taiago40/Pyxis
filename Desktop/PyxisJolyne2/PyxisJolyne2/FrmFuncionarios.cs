@@ -34,6 +34,9 @@ namespace PyxisJolyne2
 
             tabelaFuncionarios = dt;
             dgvFuncionarios.DataSource = dt;
+
+            lblTotal.Text = dt.Rows.Count.ToString();
+            lblAtivos.Text = dt.Rows.Count.ToString();
         }
 
         private void btnAdicionar_Click(object sender, EventArgs e)

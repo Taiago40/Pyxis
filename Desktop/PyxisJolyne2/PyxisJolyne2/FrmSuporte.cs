@@ -173,10 +173,11 @@ namespace PyxisJolyne2
             // Recupera o nome que já está no cartão.
             Label lblNome = cartao.Controls
                 .OfType<Label>()
-                .FirstOrDefault(lbl => lbl.Location.X == 64
-                                    && lbl.Location.Y == 12);
+                .FirstOrDefault(lbl => lbl.Location.X == 66
+                        && lbl.Location.Y == 12);
 
             string nomeCliente = lblNome?.Text ?? "Cliente";
+
 
             FrmInicio inicio = this.ParentForm as FrmInicio;
 

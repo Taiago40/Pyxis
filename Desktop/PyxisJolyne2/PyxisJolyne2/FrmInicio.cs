@@ -41,6 +41,9 @@ namespace PyxisJolyne2
 
             tabelaDispositivos = dt;
             dgvDispositivos.DataSource = dt;
+
+            lblTotal.Text = dt.Rows.Count.ToString();
+            lblAtivos.Text = dt.Rows.Count.ToString();
         }
 
         private void FormShow(Form frm)

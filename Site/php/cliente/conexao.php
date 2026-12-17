@@ -1,6 +1,6 @@
 <?php
 
-$servidor = "LAB21T-02\\SQLEXPRESS";
+$servidor = "LAB02T-10\\SQLEXPRESS";
 $banco = "PyxisDB";
 $usuario = "sa";
 $senha = "etesp";

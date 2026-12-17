@@ -1346,83 +1346,39 @@ function salvarCarrinho(carrinho) {
 // ======================================================
 
 function adicionarAoCarrinho(idProduto) {
-
     try {
+        idProduto = Number(idProduto);
 
-        idProduto =
-            Number(idProduto);
-
-
-        if (
-            !Number.isInteger(idProduto) ||
-            idProduto <= 0
-        ) {
-
-            alert(
-                "Produto inválido."
-            );
-
+        if (!Number.isInteger(idProduto) || idProduto <= 0) {
+            alert("Produto inválido.");
             return;
         }
 
+        let carrinho = obterCarrinho();
 
-        let carrinho =
-            obterCarrinho();
-
-
-        const produtoExistente =
-            carrinho.find(
-                item =>
-                    Number(item.idProduto)
-                    ===
-                    idProduto
-            );
-
+        const produtoExistente = carrinho.find(
+            item => Number(item.idProduto) === idProduto
+        );
 
         if (produtoExistente) {
-
             produtoExistente.quantidade =
-                Number(
-                    produtoExistente.quantidade
-                ) + 1;
-
+                Number(produtoExistente.quantidade || 0) + 1;
         } else {
-
             carrinho.push({
-
-                idProduto:
-                    idProduto,
-
-                quantidade:
-                    1
+                idProduto: idProduto,
+                quantidade: 1
             });
         }
 
+        salvarCarrinho(carrinho);
 
-        salvarCarrinho(
-            carrinho
-        );
+        alert("Produto adicionado ao carrinho!");
 
-
-        alert(
-            "Produto adicionado ao carrinho!"
-        );
-
-
-        window.location.href =
-            "Carrinho.html";
-
+        window.location.href = "Carrinho.html";
 
     } catch (erro) {
-
-        console.error(
-            "Erro ao adicionar produto:",
-            erro
-        );
-
-        alert(
-            "Não foi possível adicionar o produto."
-        );
+        console.error("Erro ao adicionar produto:", erro);
+        alert("Não foi possível adicionar o produto ao carrinho.");
     }
 }
 

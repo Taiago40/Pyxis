@@ -98,7 +98,7 @@ try {
     // ==========================================
 
     $stmt = $pdo->prepare("
-        EXEC aprovarPagamentoTeste
+        EXEC dbo.aprovarPagamentoTeste
             @idPagamento = :idPagamento
     ");
 
